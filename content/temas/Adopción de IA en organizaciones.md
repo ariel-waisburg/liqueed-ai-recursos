@@ -20,6 +20,7 @@ Cómo las organizaciones y las personas adoptan IA: champions, barreras, uso ace
 - [[Alex Lieberman - 37 errores en la transformación con IA]]: Lista de errores frecuentes de las empresas cuando encaran la transformación con IA.
 - [[Andrew Ng - The AI Engineering Skills Map]]: Las cuatro habilidades que más pesan hoy en ingeniería con IA, según búsquedas laborales y entrevistas.
 - [[Anthropic - Claude Forward Deployed Engineer]]: Learning path de Anthropic para partners que forma Forward Deployed Engineers de Claude: plataforma, Claude Code, MCP, skills y metodología de entrega y adopción.
+- [[Anthropic - Working with AI]]: Entrevistas en 58 empresas clientes de Anthropic: el mayor valor apareció al reorganizar roles y flujos.
 - [[Arjun Malhotra - Por qué los agentes todavía no se adoptan]]: Ocho razones por las que los agentes no se masificaron aunque la tecnología ya esté lista.
 - [[BCG - The AI Adoption Puzzle]]: Por qué crece el uso de IA pero no el impacto: cinco etapas de adopción, cinco perfiles de empleados y cuatro recomendaciones para líderes.
 - [[Comisión Europea - Ley de IA]]: Página oficial del Reglamento europeo de IA: niveles de riesgo, obligaciones y calendario actualizado tras el AI Omnibus.
@@ -34,7 +35,9 @@ Cómo las organizaciones y las personas adoptan IA: champions, barreras, uso ace
 - [[HBR - When Using AI Leads to Brain Fry]]: Usar y supervisar IA más allá de la capacidad cognitiva genera un agotamiento nuevo.
 - [[Henrik Kniberg - Generative AI in a Nutshell]]: Video dibujado y para todo público de qué es la IA generativa, cómo funciona un LLM y cómo usarla con criterio.
 - [[Hustle Badger - AI Maturity Model]]: Herramienta para medir qué tan preparada está una organización para usar IA.
+- [[Imas, Koh y Legg - Organizing Intelligence]]: Modelo teórico de 108 páginas: la coordinación, más que la competencia, define cómo la IA reorganiza las empresas.
 - [[jack - From Hierarchy to Intelligence]]: Block quiere reemplazar lo que hace la jerarquía con IA: un modelo de la empresa y de cada cliente, y una capa que arma soluciones sin que nadie las planifique.
+- [[Jeff Gothelf - Cómo dar a un equipo autoridad para rediseñar su trabajo]]: Cuatro pasos para que un equipo rediseñe su propio trabajo con IA.
 - [[Joel Salinas - Leadership in Change]]: Newsletter semanal para líderes de pymes, ONGs y quienes trabajan solos que adoptan IA sin delegarle su criterio.
 - [[Joel Salinas y Jurgen Appelo - The 5 Steps to Lean AI]]: Antes de automatizar algo con IA, preguntarse si tiene que existir: eliminar, simplificar, amplificar, automatizar y recién al final delegar.
 - [[John Cutler - TBM 420 The AI Playbook Puzzle]]: La IA amplifica las prácticas que ya existen: el trabajo es separar las que estaban rotas, las buenas y las que solo tenían sentido con restricciones viejas.
@@ -45,6 +48,7 @@ Cómo las organizaciones y las personas adoptan IA: champions, barreras, uso ace
 - [[McKinsey - Reconfigurar el trabajo con IA generativa]]: Adoptar IA generativa es fácil; convertirla en valor sostenido requiere gestionar el cambio.
 - [[McKinsey - Transforming tech services for agentic AI]]: La IA agéntica amenaza el negocio de los proveedores de servicios tecnológicos pero también les abre una oportunidad mayor, si reinventan su propuesta.
 - [[Mitchell Hashimoto - My AI Adoption Journey]]: Seis pasos con los que un ingeniero escéptico llegó a sacarle valor real a los agentes de código, contados sin hype.
+- [[Notion - A new shape for work]]: Guía de un vendor (unos 50 min) sobre contexto compartido y agentes compartidos para equipos.
 - [[Praveen Neppalli Naga - Agentic Pods en Uber]]: Cómo Uber junta a un ingeniero con un experto de negocio para lanzar un agente en dos semanas.
 - [[Rachel Laycock - Why are good developers so wary of agentic development]]: Por qué los buenos developers frenan con los agentes: que algo esté construido no significa que funcione en producción.
 - [[Runroom - AI Dojo y antipatrones de Augmented Coding Patterns]]: Una práctica grupal (randori) para construir con Claude y después revisar la sesión contra antipatrones conocidos.

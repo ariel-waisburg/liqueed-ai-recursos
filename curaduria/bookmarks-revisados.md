@@ -49,7 +49,7 @@ Registro de los bookmarks de X de Ari que ya pasaron por la rúbrica, para que c
 | 2123402215272722806 | @sermakarevich | 2026-11-19 | 2026-11-30 | descartado | índice de artículos de evals del mismo autor; el central es el bookmark 2123078038598365335 |
 | 2123392954215600484 | @santtiagom_ | 2026-11-19 | 2026-11-30 | descartado | ya está en vault |
 | 2122767213417619691 | @0xTrackmind | 2026-11-17 | 2026-11-30 | descartado | hilo de engagement sobre un paper; la fuente (harness de Anthropic) ya está en vault |
-| 2123078038598365335 | @sermakarevich | 2026-11-18 | 2026-11-30 | para próximas semanas | 3,70: buen contenido sobre evals, pero 43 min y se superpone con la n.º 6; queda fuera del tope de 15 |
+| 2123078038598365335 | @sermakarevich | 2026-11-18 | 2026-12-01 | publicada | ficha: [[Sergii Makarevych - Eval-driven development]]; aprobada el 01/12 junto con la serie |
 | 2122862267578405158 | @santtiagom_ | 2026-11-18 | 2026-11-30 | descartado | ya está en vault |
 | 2122803117897232791 | @solrizzo | 2026-11-17 | 2026-11-30 | descartado | no trata sobre IA aplicable a corporaciones (tema personal, ocio u otro rubro) |
 | 2122317234987016513 | @mundoborroso | 2026-11-16 | 2026-11-30 | descartado | no trata sobre IA aplicable a corporaciones (tema personal, ocio u otro rubro) |

@@ -36,6 +36,7 @@ Cómo se diseñan, evalúan y operan agentes.
 - [[Louis Valli - Cómo entregar un agente a un cliente]]: Cómo entregarle un agente de IA a un cliente: tres modelos, desde llave en mano hasta una solución empaquetada.
 - [[Matteo Vaccari - Tests as data]]: Si la IA escribe código y tests, el contrato tiene que estar en datos de test legibles, no en el código de test que el agente puede cambiar.
 - [[McKinsey - Transforming tech services for agentic AI]]: La IA agéntica amenaza el negocio de los proveedores de servicios tecnológicos pero también les abre una oportunidad mayor, si reinventan su propuesta.
+- [[Notion - A new shape for work]]: Guía de un vendor (unos 50 min) sobre contexto compartido y agentes compartidos para equipos.
 - [[OpenAI - A practical guide to building agents]]: Guía práctica de OpenAI para diseñar y desplegar agentes.
 - [[OWASP - Top 10 2025 de riesgos para LLMs y aplicaciones de IA generativa]]: Los diez riesgos de seguridad más importantes en aplicaciones con LLMs y cómo mitigarlos, en español.
 - [[Praveen Neppalli Naga - Agentic Pods en Uber]]: Cómo Uber junta a un ingeniero con un experto de negocio para lanzar un agente en dos semanas.
@@ -43,6 +44,10 @@ Cómo se diseñan, evalúan y operan agentes.
 - [[roadmap.sh - AI Engineer Roadmap]]: Roadmap interactivo y comunitario para volverse AI engineer: LLMs, prompting, seguridad, embeddings, bases vectoriales, RAG, agentes, multimodal y MCP.
 - [[Santi - Cuándo usar un workflow y cuándo un agente]]: La diferencia entre un workflow y un agente está en quién decide el siguiente paso; autonomía solo cuando hace falta.
 - [[Santi - Harness Engineering explicado desde cero]]: Introducción desde cero al harness engineering: las piezas del sistema que rodea al modelo y por qué hay que medirlo y mejorarlo.
+- [[Sergii Makarevych - Agentic evals]]: Evaluar a un agente por lo que cambió y por si lo resuelve siempre, antes de darle permisos.
+- [[Sergii Makarevych - Eval-driven development]]: Escribir las evals antes de construir y usarlas para elegir modelo, retrieval y diseño.
+- [[Sergii Makarevych - Evals how to know whether an AI system actually works]]: Introducción a las evals en lenguaje llano: armar pruebas, calificar y validar al evaluador.
+- [[Sergii Makarevych - How to write and test agent skills with evals]]: Medir si un agente sigue una skill y si seguirla mejora el resultado.
 - [[Uber - How Uber Evals 1 Million Agent Skill Invocations]]: Cómo Uber distribuye, evalúa y mejora más de 5.000 skills de agentes en toda la empresa.
 - [[Uber - Running a Software Factory Efficiently]]: Cómo Uber controla el costo de su fábrica de software con agentes sin frenar la adopción.
 - [[Vercel - Agents are users, so your software needs evals]]: Si los agentes usan tu software en nombre de las personas, hay que medir qué tan bien completan tareas con él.

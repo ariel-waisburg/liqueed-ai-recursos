@@ -15,6 +15,7 @@ Cómo funcionan por dentro los modelos y los sistemas de ML en producción.
 - [[Chip Huyen - MLOps guide]]: Ruta de aprendizaje y recursos para llevar modelos de ML a producción, más consejos de carrera.
 - [[François Chollet - Deep Learning with Python]]: El libro del creador de Keras para entender cómo funcionan las redes neuronales por detrás, ahora en una tercera edición (2025) que llega hasta modelos generativos.
 - [[Henrik Kniberg - Presentando el libro Generative AI in a Nutshell]]: Henrik Kniberg presenta el libro que amplía su video "Generative AI in a Nutshell", pensado para todo público y traducido con IA a 32 idiomas.
+- [[Maarten Grootendorst - A Visual Guide to Agent Harnesses]]: Comparación visual de cuatro harnesses de código abierto a partir de su código.
 - [[Matt Pocock - Full Walkthrough Workflow for AI Coding]]: Workshop de Matt Pocock con un flujo completo para programar con agentes, de una idea ambigua a un PRD, issues en vertical slices e implementación con TDD.
 - [[roadmap.sh - AI Engineer Roadmap]]: Roadmap interactivo y comunitario para volverse AI engineer: LLMs, prompting, seguridad, embeddings, bases vectoriales, RAG, agentes, multimodal y MCP.
 - [[Sebastian Raschka - A Visual Guide to Attention Variants]]: Guía visual de las variantes de atención que usan los LLM actuales.
