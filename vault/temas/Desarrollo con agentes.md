@@ -16,6 +16,7 @@ Cómo se trabaja con agentes de código: workflows, calidad, tests, CI, slop.
 - [[Agent Skills - Especificación abierta]]: Especificación abierta de Agent Skills: carpetas con instrucciones y scripts que un agente carga solo cuando las necesita. _(resumido-parcial)_
 - [[AI Engineering from Scratch - Learning paths]]: Sitio abierto y gratuito con lecciones prácticas de ingeniería de IA, organizadas en rutas de aprendizaje. _(resumido-parcial)_
 - [[Alvaro - De revisar cada cambio a coordinar seis agentes]]: Relato en primera persona de cómo pasó de revisar cambio por cambio en Cursor a coordinar seis agentes en paralelo. _(resumido-parcial)_
+- [[Andrew Ng - The AI Engineering Skills Map]]: Las cuatro habilidades que más pesan hoy en ingeniería con IA, según búsquedas laborales y entrevistas.
 - [[Anthropic - Claude Forward Deployed Engineer]]: Learning path de Anthropic para partners que forma Forward Deployed Engineers de Claude: plataforma, Claude Code, MCP, skills y metodología de entrega y adopción. _(resumido-parcial)_
 - [[Anthropic - Effective context engineering for AI agents]]: Guía de Anthropic para elegir en cada paso la información mínima y útil que ve un agente, porque el contexto es un presupuesto de atención.
 - [[Anthropic - Harness design for long-running apps]]: Cómo Anthropic usa un planificador, un generador y un evaluador para que Claude construya apps completas en corridas de horas, y por qué simplificarlo cuando mejoran los modelos.
@@ -32,6 +33,7 @@ Cómo se trabaja con agentes de código: workflows, calidad, tests, CI, slop.
 - [[Felipe Polo - No AI Slop Manifesto]]: Un manifiesto contra el 'AI slop', inspirado en el Manifiesto Ágil, surgido en el AI Engineer Code Summit 2026. _(resumido-parcial)_
 - [[Franco Petruccelli - El CI está hecho para humanos]]: Cuando hay agentes abriendo PRs todo el día, el cuello de botella deja de ser escribir código y pasa a ser confirmar que lo que hicieron funciona. _(resumido-parcial)_
 - [[Félix López - ProtoAIpos]]: Prototipos hechos con IA que parecen terminados pero no tienen lo que hace falta para producción, y cómo organizar el trabajo para convivir con ellos.
+- [[Geoffrey Litt - Understanding is the new bottleneck]]: Tres técnicas para seguir entendiendo el código que escriben los agentes: explicaciones con quiz, micro-mundos y espacios compartidos.
 - [[Germán Del Zotto - Utilizando la IA en diferentes contextos]]: La misma persona con las mismas herramientas obtiene resultados muy distintos con IA en un proyecto personal y en una empresa grande: el debate depende del contexto.
 - [[GitHub - Spec Kit]]: Toolkit open source de GitHub para trabajar con agentes de código siguiendo Spec-Driven Development.
 - [[heidrian - Art Movements UX]]: Skill que reemplaza el diseño de UI genérico de los modelos por un kit de diseño derivado de obras de arte elegidas según los problemas del producto. _(resumido-parcial)_
@@ -40,7 +42,10 @@ Cómo se trabaja con agentes de código: workflows, calidad, tests, CI, slop.
 - [[HumanLayer - Skill Issue: Harness Engineering]]: Muchas fallas de los agentes de código vienen de la configuración, no del modelo.
 - [[Jalal Ashrafi - Stop babysitting your PRs]]: Un loop de código determinístico, sin IA, que mueve los PRs de varios agentes: les pide arreglos, gradúa el riesgo y persigue a los revisores. _(resumido-parcial)_
 - [[Josiah Parappally - Cómo despachar cambios con agentes como en Ramp]]: La cadena que permite delegar un cambio a un agente y pasar a otra cosa: entorno, agentes en volumen, CI, revisión con evidencia, merge queue y QA en staging. _(resumido-parcial)_
+- [[Julián De Angelis - Cognitive Debt in AI-Native Software Engineering]]: Qué es la deuda cognitiva y prácticas de equipo para que no crezca al trabajar con agentes.
 - [[Kun Chen - Los cuatro tipos de validación en CI]]: Separar cuatro tipos de validación y correr cada uno en el momento justo, porque correr todo en cada PR no escala a la velocidad de los agentes.
+- [[Lenny's Podcast - Coding is solved, now what (Simon Willison)]]: Simon Willison sobre qué cambió en la ingeniería de software con los agentes de código y qué sigue siendo trabajo humano. _(resumido-parcial)_
+- [[Lorna Suriano - Cuál es el número óptimo de agentes]]: Reglas para elegir entre un agente, varios en paralelo o un pipeline, a partir de cuatro estudios.
 - [[Maggie Appleton - One Developer, Two Dozen Agents, Zero Alignment]]: Los agentes de código están pensados para una persona sola, y el problema ahora es alinearse en equipo.
 - [[Mark Ajzenstadt - Prácticas de ingeniería antes que skills y subagentes]]: Lo que hace funcionar a los agentes que escriben código son prácticas de ingeniería de siempre, no más skills y subagentes.
 - [[Martin Fowler - Exploring Generative AI]]: Serie viva de notas sobre cómo la IA generativa cambia el desarrollo de software.

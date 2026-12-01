@@ -52,6 +52,14 @@ Entran con la misma rúbrica que el resto: si son el mejor recurso del tema, aun
 | Runroom | Sin RSS. Sitemap: https://www.runroom.com/sitemap.xml (sin `lastmod`) y categoría https://www.runroom.com/es/realworld/categoria/adopcion-de-la-ia | 19/11/2026 | a prueba | Semanal | Sección "Realworld": artículos y podcast, en español e inglés. Detectar URLs nuevas de `/realworld/` comparando el sitemap con la corrida anterior; la fecha real está en el `datePublished` del JSON-LD de cada página. Usar la versión en español. |
 | Abundly AI (empresa de Henrik Kniberg) | Sin RSS. Sitemap: https://www.abundly.ai/sitemap.xml y listado https://www.abundly.ai/blog | 06/11/2026 | confiable | Mensual | El `lastmod` del sitemap no es la fecha de publicación (se reescribe al editar): la fecha real está en el `datePublished` de cada página. El listado del blog viene ordenado del más nuevo al más viejo. `/blog/rss.xml` devuelve HTML, no un feed. |
 
+## Sumadas por Ari el 01/12/2026 (digest del 30/11)
+
+| Fuente | Feed verificado | Último ítem al 01/12/2026 | Estado | Cadencia | Notas |
+|---|---|---|---|---|---|
+| Félix López (Substack) | https://flopezluis.substack.com/feed | 13/11/2026 | a prueba | Mensual | En español. Ya hay tres fichas suyas en el vault. |
+| Geoffrey Litt | https://www.geoffreylitt.com/feed.xml | 02/07/2026 | a prueba | Mensual | Publica poco. Trabaja en Notion: separar las ideas de las demos de producto. |
+| Simon Willison (blog) | https://simonwillison.net/atom/everything/ | 30/11/2026 | a prueba | Semanal | Publica varias veces por día (artículos, links y citas). Filtrar los posts sobre sus propias herramientas (Datasette, LLM y similares); quedarse con análisis y con lo que cuenta de sus apariciones en podcasts. |
+
 ## Otras fuentes ya presentes en el vault (semilla, a prueba)
 
 Se suman al relevamiento cuando Ari lo confirme: martinfowler.com, Anthropic, HumanLayer, Sebastian Raschka, Age of Product (Stefan Wolpers), McKinsey.

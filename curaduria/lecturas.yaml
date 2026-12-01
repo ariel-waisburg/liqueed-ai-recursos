@@ -17,19 +17,19 @@
 # Textos (pedido de Ari, 25/11/2026): cortos, sobrios y verificables. Nada que suponga la etapa de la
 # organización de quien lee ni prometa resultados. `minutos` va en la tarjeta, no en el título.
 
-revisado: 2026-11-25
+revisado: 2026-12-01
 
 lecturas_rapidas:
   - id: adopcion-10
     titulo: "Adopción de IA"
     minutos: 10
     perfil: [tecnico, producto, cultura-organizacion]
-    descripcion: "Champions, la mirada de IT y primeros pasos en un área."
+    descripcion: "Champions, agentes construidos con cada área y primeros pasos."
     items:
       - ficha: "Abundly - The Power of Anointing Gen AI Champions"
         por_que: "El rol de los champions en la adopción."
-      - ficha: "Aaron Levie - Lo que dicen los líderes de IT sobre agentes"
-        por_que: "Qué preocupa a líderes de IT: cambio, costos y sistemas legados."
+      - ficha: "Praveen Neppalli Naga - Agentic Pods en Uber"
+        por_que: "Ingenieros y expertos de negocio construyen agentes juntos en dos semanas."
       - ficha: "Matías Frydman - Cinco pasos para adoptar IA en un área"
         por_que: "Cinco pasos para empezar en un área. En español."
 
@@ -84,7 +84,7 @@ lecturas_rapidas:
     titulo: "Gobernanza de IA"
     minutos: 30
     perfil: [tecnico, producto, cultura-organizacion]
-    descripcion: "El Reglamento europeo, guías para cumplirlo y un caso."
+    descripcion: "El Reglamento europeo, guías para cumplirlo, un caso y un criterio para el código generado."
     items:
       - ficha: "Comisión Europea - Ley de IA"
         por_que: "Niveles de riesgo y calendario, de la fuente oficial."
@@ -92,6 +92,8 @@ lecturas_rapidas:
         por_que: "Guías y checklists por requisito. En español."
       - ficha: "Félix López - Nuestra estrategia para la adopción de IA"
         por_que: "Cómo una organización aprueba herramientas con límites de datos y seguridad."
+      - ficha: "Mitchell Hashimoto - La whiteboard defense"
+        por_que: "Un criterio para lanzar código generado con IA: poder explicarlo y defenderlo."
 
 recorridos:
   - id: producto-primeros-pasos
@@ -130,6 +132,9 @@ recorridos:
         por_que: "Cómo evalúa Uber sus agentes a gran escala."
       - ficha: "OWASP - Top 10 2025 de riesgos para LLMs y aplicaciones de IA generativa"
         por_que: "Diez riesgos de seguridad en aplicaciones con LLMs. En español."
+    para_profundizar:
+      - ficha: "Geoffrey Litt - Understanding is the new bottleneck"
+        por_que: "Técnicas para entender el código que escriben los agentes."
 
   - id: cultura-adopcion-social
     titulo: "Cultura y RR. HH."
