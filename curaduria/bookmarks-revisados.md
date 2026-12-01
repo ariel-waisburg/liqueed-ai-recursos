@@ -3,9 +3,9 @@
 Registro de los bookmarks de X de Ari que ya pasaron por la rúbrica, para que cada digest revise solo los IDs nuevos. Solo lectura: Faro nunca agrega, borra ni mueve bookmarks.
 
 - **Primera revisión:** 30/11/2026 (hora de Buenos Aires). Se leyeron los 396 bookmarks que devolvió el conector `user-X` paginando hasta el final (4 páginas). Ari no tiene carpetas de bookmarks.
-- **Decisiones:** `candidato` (entró al digest del día, con su número), `para próximas semanas` (supera o roza el umbral pero quedó fuera del tope de 15 de la primera pasada) y `descartado` (con el motivo).
+- **Decisiones:** `candidato` (entró al digest del día, con su número), `para próximas semanas` (supera o roza el umbral pero quedó fuera del tope de 15 de la primera pasada) y `descartado` (con el motivo). Después de la respuesta de Ari, los `candidato` pasan a `aprobado por Ari (fecha), con ficha` o `rechazado por Ari (fecha)`.
 - Cuando el motivo dice "3,xx", es el puntaje con la rúbrica; si no, el bookmark no pasó un filtro de entrada.
-- **Resultado de la primera pasada:** 13 candidatos, 2 para próximas semanas y 381 descartados.
+- **Resultado de la primera pasada:** 13 candidatos, 2 para próximas semanas y 381 descartados. El 01/12/2026 Ari aprobó 10 de los 13 candidatos y rechazó 3 (n.º 2, 7 y 8 del digest).
 
 | ID | Autor | Fecha del post | Revisado | Decisión | Motivo |
 |---|---|---|---|---|---|
@@ -67,7 +67,7 @@ Registro de los bookmarks de X de Ari que ya pasaron por la rúbrica, para que c
 | 2121355013721129363 | @Lualvarez | 2026-11-13 | 2026-11-30 | descartado | no trata sobre IA aplicable a corporaciones (tema personal, ocio u otro rubro) |
 | 2121180666272293360 | @bd_rober | 2026-11-13 | 2026-11-30 | descartado | no trata sobre IA aplicable a corporaciones (tema personal, ocio u otro rubro) |
 | 2121292734279680071 | @opsek_io | 2026-11-13 | 2026-11-30 | descartado | campaña de seguridad promocional |
-| 2121292907617423712 | @flopezluis | 2026-11-13 | 2026-11-30 | candidato | digest n.º 15 (3,60): se evaluó el post enlazado de Félix López |
+| 2121292907617423712 | @flopezluis | 2026-11-13 | 2026-11-30 | aprobado por Ari (01/12), con ficha | digest n.º 15 (3,60): se evaluó el post enlazado de Félix López |
 | 2121286984018915498 | @gabipuricelli | 2026-11-13 | 2026-11-30 | descartado | plantilla breve de AGENTS.md, sin evidencia ni autoría de referencia |
 | 2121202551416918338 | @francastromt | 2026-11-13 | 2026-11-30 | descartado | anuncio de evento |
 | 2121223891607576997 | @francastromt | 2026-11-13 | 2026-11-30 | descartado | anuncio de evento |
@@ -84,7 +84,7 @@ Registro de los bookmarks de X de Ari que ya pasaron por la rúbrica, para que c
 | 2120276628005679160 | @0fevzibaba6 | 2026-11-10 | 2026-11-30 | descartado | promocional |
 | 2120223269580149204 | @bbbolsa | 2026-11-10 | 2026-11-30 | descartado | guía no accesible desde el post |
 | 2120296479432557026 | @sevenfleabag | 2026-11-10 | 2026-11-30 | descartado | no trata sobre IA aplicable a corporaciones (tema personal, ocio u otro rubro) |
-| 2120211695453028770 | @lennysan | 2026-11-10 | 2026-11-30 | candidato | digest n.º 8 (3,90): informe de mercado laboral tech de Lenny (parte de pago) |
+| 2120211695453028770 | @lennysan | 2026-11-10 | 2026-11-30 | rechazado por Ari (01/12) | digest n.º 8 (3,90): informe de mercado laboral tech de Lenny (parte de pago) |
 | 2120152762520322182 | @nachosiciliano | 2026-11-10 | 2026-11-30 | descartado | no trata sobre IA aplicable a corporaciones (tema personal, ocio u otro rubro) |
 | 2120216618764816698 | @63gus | 2026-11-10 | 2026-11-30 | descartado | no trata sobre IA aplicable a corporaciones (tema personal, ocio u otro rubro) |
 | 2120259057877463438 | @MALEONRO | 2026-11-10 | 2026-11-30 | descartado | truco de GTM, no trata sobre IA |
@@ -155,7 +155,7 @@ Registro de los bookmarks de X de Ari que ya pasaron por la rúbrica, para que c
 | 2110436944799002641 | @Shpigford | 2026-10-14 | 2026-11-30 | descartado | promocional |
 | 2110489815112184179 | @LuchoCAB68 | 2026-10-14 | 2026-11-30 | descartado | pregunta |
 | 2110547458870632590 | @tebayoso | 2026-10-15 | 2026-11-30 | descartado | sin contexto |
-| 2110023283169247623 | @felixrieseberg | 2026-10-13 | 2026-11-30 | candidato | digest n.º 13 (3,70): se evaluó el artículo enlazado de Felix Rieseberg |
+| 2110023283169247623 | @felixrieseberg | 2026-10-13 | 2026-11-30 | aprobado por Ari (01/12), con ficha | digest n.º 13 (3,70): se evaluó el artículo enlazado de Felix Rieseberg |
 | 2108714124746096939 | @seguia81 | 2026-10-10 | 2026-11-30 | descartado | herramienta educativa para contadores, sin autoría verificable |
 | 2110442908969308616 | @johnloeber | 2026-10-14 | 2026-11-30 | descartado | no trata sobre IA aplicable a corporaciones (tema personal, ocio u otro rubro) |
 | 2110356905327558914 | @uxbs_cris | 2026-10-14 | 2026-11-30 | descartado | pregunta |
@@ -185,7 +185,7 @@ Registro de los bookmarks de X de Ari que ya pasaron por la rúbrica, para que c
 | 2104624577024495836 | @santtiagom_ | 2026-09-28 | 2026-11-30 | descartado | system design, no trata sobre IA |
 | 2104925433770934758 | @renapiermarini | 2026-09-29 | 2026-11-30 | descartado | promocional |
 | 2104626645869236630 | @ataiiam | 2026-09-28 | 2026-11-30 | descartado | recomienda un post de terceros que no se evaluó en esta pasada |
-| 2103546630192685350 | @chamath | 2026-09-25 | 2026-11-30 | candidato | digest n.º 7 (3,90): ROI de la IA; se evaluó el deep dive de Social Capital |
+| 2103546630192685350 | @chamath | 2026-09-25 | 2026-11-30 | rechazado por Ari (01/12) | digest n.º 7 (3,90): ROI de la IA; se evaluó el deep dive de Social Capital |
 | 2103591645451264431 | @himarkyi | 2026-09-25 | 2026-11-30 | descartado | engagement |
 | 2103905770215768485 | @santtiagom_ | 2026-09-26 | 2026-11-30 | descartado | system design, no IA |
 | 2103838186317238273 | @santtiagom_ | 2026-09-26 | 2026-11-30 | descartado | tip breve; ya hay fichas del autor |
@@ -213,7 +213,7 @@ Registro de los bookmarks de X de Ari que ya pasaron por la rúbrica, para que c
 | 2060321842716365147 | @MikeBradleyAI | 2026-05-29 | 2026-11-30 | descartado | hardware |
 | 2100207219912360340 | @zanoni | 2026-09-16 | 2026-11-30 | descartado | IA en periodismo, no corporativo |
 | 2100028753057329355 | @santisiri | 2026-09-16 | 2026-11-30 | descartado | IA en periodismo, no corporativo |
-| 2100249348345057389 | @mitchellh | 2026-09-16 | 2026-11-30 | candidato | digest n.º 4 (4,20): criterio de uso responsable de IA (Mitchell Hashimoto) |
+| 2100249348345057389 | @mitchellh | 2026-09-16 | 2026-11-30 | aprobado por Ari (01/12), con ficha | digest n.º 4 (4,20): criterio de uso responsable de IA (Mitchell Hashimoto) |
 | 2099501195006238899 | @a16z | 2026-09-14 | 2026-11-30 | descartado | resumen breve de una charla |
 | 2099852769389604973 | @liambraus | 2026-09-15 | 2026-11-30 | descartado | hype |
 | 2099909818727453117 | @thaiscbranco_ | 2026-09-15 | 2026-11-30 | descartado | promocional |
@@ -275,7 +275,7 @@ Registro de los bookmarks de X de Ari que ya pasaron por la rúbrica, para que c
 | 2089858862107201669 | @BenjDicken | 2026-08-18 | 2026-11-30 | descartado | control de versiones, no trata sobre IA |
 | 2089737578169970732 | @SwamiMalode | 2026-08-18 | 2026-11-30 | descartado | no trata sobre IA aplicable a corporaciones (tema personal, ocio u otro rubro) |
 | 2089702070085698027 | @darylginn | 2026-08-18 | 2026-11-30 | descartado | no trata sobre IA aplicable a corporaciones (tema personal, ocio u otro rubro) |
-| 2089838277729890437 | @lotte_verheyden | 2026-08-18 | 2026-11-30 | candidato | digest n.º 6 (4,00): cómo elegir métricas de evals (Langfuse) |
+| 2089838277729890437 | @lotte_verheyden | 2026-08-18 | 2026-11-30 | aprobado por Ari (01/12), con ficha | digest n.º 6 (4,00): cómo elegir métricas de evals (Langfuse) |
 | 2089593578473574842 | @HVemasani | 2026-08-18 | 2026-11-30 | descartado | stack para startups, no corporativo |
 | 2089617789686546873 | @TeeDevh | 2026-08-18 | 2026-11-30 | descartado | SEO |
 | 2089730191195017642 | @moguzbulbul | 2026-08-18 | 2026-11-30 | descartado | no trata sobre IA aplicable a corporaciones (tema personal, ocio u otro rubro) |
@@ -296,7 +296,7 @@ Registro de los bookmarks de X de Ari que ya pasaron por la rúbrica, para que c
 | 2089116374031544732 | @ferminrp | 2026-08-16 | 2026-11-30 | descartado | no trata sobre IA aplicable a corporaciones (tema personal, ocio u otro rubro) |
 | 2070147687366754403 | @NiGentile | 2026-06-25 | 2026-11-30 | descartado | no trata sobre IA aplicable a corporaciones (tema personal, ocio u otro rubro) |
 | 2089362156948987973 | @alvarombt | 2026-08-17 | 2026-11-30 | descartado | ya está en vault |
-| 2089130048766845416 | @juliandeangeIis | 2026-08-16 | 2026-11-30 | candidato | digest n.º 9 (3,80): se evaluó el artículo de Cognitive Debt que cita el post |
+| 2089130048766845416 | @juliandeangeIis | 2026-08-16 | 2026-11-30 | aprobado por Ari (01/12), con ficha | digest n.º 9 (3,80): se evaluó el artículo de Cognitive Debt que cita el post |
 | 2088762041842716966 | @alejandrocsome | 2026-08-15 | 2026-11-30 | descartado | no trata sobre IA |
 | 2088929814719713457 | @fesja | 2026-08-16 | 2026-11-30 | descartado | opinión breve |
 | 2088995192531800231 | @MathiasChu | 2026-08-16 | 2026-11-30 | descartado | pregunta |
@@ -310,14 +310,14 @@ Registro de los bookmarks de X de Ari que ya pasaron por la rúbrica, para que c
 | 2088345102540587356 | @caspar_br | 2026-08-14 | 2026-11-30 | descartado | diagrama de vendor, breve |
 | 2088373266570158081 | @santisiri | 2026-08-14 | 2026-11-30 | descartado | uso creativo, no corporativo |
 | 2088735125744070932 | @rauchg | 2026-08-15 | 2026-11-30 | descartado | no trata sobre IA |
-| 2088742742499205219 | @lornasuriano | 2026-08-15 | 2026-11-30 | candidato | digest n.º 11 (3,70): artículo en español sobre cuántos agentes usar |
+| 2088742742499205219 | @lornasuriano | 2026-08-15 | 2026-11-30 | aprobado por Ari (01/12), con ficha | digest n.º 11 (3,70): artículo en español sobre cuántos agentes usar |
 | 2088366530702516489 | @sarimrmalik | 2026-08-14 | 2026-11-30 | descartado | diseño de APIs, no trata sobre IA |
 | 2088631263737364818 | @rasbt | 2026-08-15 | 2026-11-30 | descartado | técnico de nicho (watermarking) |
 | 2088575565888713095 | @himarkyi | 2026-08-15 | 2026-11-30 | descartado | engagement |
 | 2087915800933933510 | @clayul | 2026-08-13 | 2026-11-30 | descartado | resumen de segunda mano |
 | 2088325467975602225 | @MaxiPortes | 2026-08-14 | 2026-11-30 | descartado | pregunta |
 | 2088463545377690027 | @mormonnegro | 2026-08-15 | 2026-11-30 | descartado | reflexión personal sin evidencia |
-| 2088148152822251636 | @baotiao | 2026-08-14 | 2026-11-30 | candidato | digest n.º 3 (4,30): se evaluó el artículo enlazado de Geoffrey Litt |
+| 2088148152822251636 | @baotiao | 2026-08-14 | 2026-11-30 | aprobado por Ari (01/12), con ficha | digest n.º 3 (4,30): se evaluó el artículo enlazado de Geoffrey Litt |
 | 2088319937827766702 | @MathiasChu | 2026-08-14 | 2026-11-30 | descartado | no trata sobre IA aplicable a corporaciones (tema personal, ocio u otro rubro) |
 | 2088285410367606927 | @Mr_Buzzoni | 2026-08-14 | 2026-11-30 | descartado | engagement |
 | 2082065077021335632 | @nurijanian | 2026-07-28 | 2026-11-30 | descartado | 3,30: skill para PMs, breve |
@@ -327,7 +327,7 @@ Registro de los bookmarks de X de Ari que ya pasaron por la rúbrica, para que c
 | 2087959982310330695 | @iiiichigo_chan | 2026-08-13 | 2026-11-30 | descartado | engagement; ya hay ficha sobre graph engineering |
 | 2088282001480818847 | @svpino | 2026-08-14 | 2026-11-30 | descartado | recomendación de libro de carrera, no evaluado |
 | 2087996726045036776 | @BettaTech | 2026-08-13 | 2026-11-30 | descartado | video de aprendizaje personal; ya hay ficha del autor |
-| 2088302050706686198 | @AndrewYNg | 2026-08-14 | 2026-11-30 | candidato | digest n.º 5 (4,10): AI Engineering Skills Map (Andrew Ng) |
+| 2088302050706686198 | @AndrewYNg | 2026-08-14 | 2026-11-30 | aprobado por Ari (01/12), con ficha | digest n.º 5 (4,10): AI Engineering Skills Map (Andrew Ng) |
 | 2087908921864323112 | @rvaniaaaa | 2026-08-13 | 2026-11-30 | descartado | engagement |
 | 2087838102698246570 | @atullchaurasia | 2026-08-13 | 2026-11-30 | descartado | lista de papers |
 | 2087941411341734062 | @system_monarch | 2026-08-13 | 2026-11-30 | descartado | lista de engagement |
@@ -381,15 +381,15 @@ Registro de los bookmarks de X de Ari que ya pasaron por la rúbrica, para que c
 | 2066182223213293753 | @satyanadella | 2026-06-14 | 2026-11-30 | descartado | 3,20: ensayo de Satya Nadella sobre la firma, sin bajada aplicable |
 | 2075759410425757848 | @vasuman | 2026-07-11 | 2026-11-30 | descartado | engagement |
 | 2075002604963471523 | @immad | 2026-07-08 | 2026-11-30 | descartado | cultura de empresa, no trata sobre IA |
-| 2075571269526003788 | @btaylor | 2026-07-10 | 2026-11-30 | candidato | digest n.º 2 (4,30): se evaluó el artículo enlazado de Sierra (Neil Rahilly) |
+| 2075571269526003788 | @btaylor | 2026-07-10 | 2026-11-30 | rechazado por Ari (01/12) | digest n.º 2 (4,30): se evaluó el artículo enlazado de Sierra (Neil Rahilly) |
 | 2075757326582063546 | @santiagollach | 2026-07-11 | 2026-11-30 | descartado | no trata sobre IA |
 | 2075302830328393740 | @businessbarista | 2026-07-09 | 2026-11-30 | descartado | recomendación de terceros sin evaluar |
 | 2075253338275303572 | @fedeogue | 2026-07-09 | 2026-11-30 | descartado | pregunta |
-| 2074605343439810922 | @praveenTweets | 2026-07-07 | 2026-11-30 | candidato | digest 2026-11-30 n.º 1 (4,60): caso Uber, Agentic Pods en 16 áreas de negocio |
+| 2074605343439810922 | @praveenTweets | 2026-07-07 | 2026-11-30 | aprobado por Ari (01/12), con ficha | digest 2026-11-30 n.º 1 (4,60): caso Uber, Agentic Pods en 16 áreas de negocio |
 | 2074639576107274693 | @0xCodila | 2026-07-07 | 2026-11-30 | descartado | engagement |
 | 2074934053036273788 | @G_Programming | 2026-07-08 | 2026-11-30 | descartado | setup personal de review adversarial |
 | 2074905462873464858 | @gastonfonceadev | 2026-07-08 | 2026-11-30 | descartado | recomendación de terceros sin evaluar |
-| 2074889004336423080 | @MathiasChu | 2026-07-08 | 2026-11-30 | candidato | digest n.º 12 (3,70): artículo en español sobre 3 años y medio de adopción en una agencia |
+| 2074889004336423080 | @MathiasChu | 2026-07-08 | 2026-11-30 | aprobado por Ari (01/12), con ficha | digest n.º 12 (3,70): artículo en español sobre 3 años y medio de adopción en una agencia |
 | 2073860421061161065 | @nrmehta | 2026-07-05 | 2026-11-30 | descartado | predicciones |
 | 2073896453135827103 | @ram4_dev | 2026-07-05 | 2026-11-30 | descartado | tip breve |
 | 2073057729594204605 | @Ben_escrito | 2026-07-03 | 2026-11-30 | descartado | lista de engagement |

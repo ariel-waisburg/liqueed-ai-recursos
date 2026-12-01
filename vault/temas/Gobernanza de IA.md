@@ -20,6 +20,7 @@ Marcos para decidir, gobernar y medir el valor de la IA.
 - [[Hustle Badger - AI Maturity Model]]: Herramienta para medir qué tan preparada está una organización para usar IA.
 - [[IMDA - Model AI Governance Framework for Agentic AI]]: Marco de gobierno para agentes: acotar riesgos, responsabilidad humana, controles técnicos y formación de quien los usa. _(resumido-parcial)_
 - [[Matías Faure - Matriz de uso aceptable de IA]]: Una matriz para acordar con un equipo qué uso de IA es aceptable antes de empezar a colaborar en un proyecto. _(pendiente-captura)_
+- [[Mitchell Hashimoto - La whiteboard defense]]: Un criterio para lanzar código generado con IA: poder explicarlo y defenderlo en un pizarrón.
 - [[NIST - Perfil de IA generativa del AI RMF]]: Doce riesgos propios de la IA generativa y más de 200 acciones sugeridas para gobernarlos, medirlos y gestionarlos. _(resumido-parcial)_
 - [[OWASP - Top 10 2025 de riesgos para LLMs y aplicaciones de IA generativa]]: Los diez riesgos de seguridad más importantes en aplicaciones con LLMs y cómo mitigarlos, en español. _(resumido-parcial)_
 - [[SEVEN-G - AI Consulting (Fernando García Varela)]]: Portal con metodologías abiertas para decidir dónde invertir en IA, gobernar cada caso de uso y medir el valor real.

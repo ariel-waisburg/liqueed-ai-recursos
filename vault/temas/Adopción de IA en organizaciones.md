@@ -20,6 +20,7 @@ Cómo las organizaciones y las personas adoptan IA: champions, barreras, uso ace
 - [[Abundly AI - Plataforma de agentes]]: Plataforma europea donde los equipos de negocio construyen sus propios agentes en lenguaje natural y IT pone los controles.
 - [[Agility at Scale - Priorización de casos de uso de IA]]: Marco para encontrar casos de uso de IA y elegir los pocos que vale la pena financiar.
 - [[Alex Lieberman - 37 errores en la transformación con IA]]: Lista de errores frecuentes de las empresas cuando encaran la transformación con IA. _(resumido-parcial)_
+- [[Andrew Ng - The AI Engineering Skills Map]]: Las cuatro habilidades que más pesan hoy en ingeniería con IA, según búsquedas laborales y entrevistas.
 - [[Anthropic - Claude Forward Deployed Engineer]]: Learning path de Anthropic para partners que forma Forward Deployed Engineers de Claude: plataforma, Claude Code, MCP, skills y metodología de entrega y adopción. _(resumido-parcial)_
 - [[Arjun Malhotra - Por qué los agentes todavía no se adoptan]]: Ocho razones por las que los agentes no se masificaron aunque la tecnología ya esté lista.
 - [[BCG - The AI Adoption Puzzle]]: Por qué crece el uso de IA pero no el impacto: cinco etapas de adopción, cinco perfiles de empleados y cuatro recomendaciones para líderes. _(resumido-parcial)_
@@ -28,7 +29,9 @@ Cómo las organizaciones y las personas adoptan IA: champions, barreras, uso ace
 - [[Daan van Rossum - People copy people]]: La adopción de IA se contagia entre pares: la gente copia lo que ve hacer a colegas de confianza.
 - [[Dan Shipper - We need to change how we measure AI]]: Con la misma encuesta y los mismos modelos, cada persona de un equipo encontró algo distinto: propone medir la IA por qué tan bien hace el trabajo de cada uno.
 - [[Digital Applied - Agentic AI Maturity Model]]: Modelo de madurez de cinco etapas para la IA agéntica en empresas.
+- [[Félix López - El fin de la profesión, o no]]: Por qué más productividad con IA no implica por sí sola que sobren ingenieros.
 - [[Félix López - Nuestra estrategia para la adopción de IA]]: Cómo una organización de ingeniería de más de 100 personas, con restricciones fuertes de datos y seguridad, se organizó para ser "AI First".
+- [[Felix Rieseberg - How to be more ambitious]]: Cuatro tipos de ambición al usar IA, aplicados a una revisión trimestral del negocio.
 - [[GDS - AI Playbook for the UK Government]]: Diez principios y un modelo de responsabilidades para usar IA de forma segura en una gran organización. _(resumido-parcial)_
 - [[Gergely Orosz - Forward Deployed Engineers]]: Qué es el Forward Deployed Engineer, el ingeniero que trabaja dentro del cliente, y por qué las empresas de IA lo buscan para llevar sus modelos a casos reales. _(resumido-parcial)_
 - [[HBR - When Using AI Leads to Brain Fry]]: Usar y supervisar IA más allá de la capacidad cognitiva genera un agotamiento nuevo. _(resumido-parcial)_
@@ -40,11 +43,13 @@ Cómo las organizaciones y las personas adoptan IA: champions, barreras, uso ace
 - [[John Cutler - TBM 420 The AI Playbook Puzzle]]: La IA amplifica las prácticas que ya existen: el trabajo es separar las que estaban rotas, las buenas y las que solo tenían sentido con restricciones viejas.
 - [[lauren - Automate Anything with Grok Bot]]: Cómo pensar una automatización con un bot (objetivo, proceso, criterio implícito, feedback y disparadores), contado para cualquier persona. _(resumido-parcial)_
 - [[liqueed - Programa AI Champion]]: Programa presencial de dos días para formar AI Champions que conviertan experimentos sueltos con IA en prácticas repetibles del equipo.
+- [[Mathias Chu - Mi experiencia implementando IA en 3 años y medio]]: Las etapas de adopción de IA en una agencia, de licencias para todos a una plataforma interna.
 - [[Matías Faure - Matriz de uso aceptable de IA]]: Una matriz para acordar con un equipo qué uso de IA es aceptable antes de empezar a colaborar en un proyecto. _(pendiente-captura)_
 - [[Matías Frydman - Cinco pasos para adoptar IA en un área]]: Aprender primero, nombrar champions, elegir un proceso que duela, llevarlo al 95% y escalar lo que funciona.
 - [[McKinsey - Reconfigurar el trabajo con IA generativa]]: Adoptar IA generativa es fácil; convertirla en valor sostenido requiere gestionar el cambio.
 - [[McKinsey - Transforming tech services for agentic AI]]: La IA agéntica amenaza el negocio de los proveedores de servicios tecnológicos pero también les abre una oportunidad mayor, si reinventan su propuesta. _(resumido-parcial)_
 - [[Mitchell Hashimoto - My AI Adoption Journey]]: Seis pasos con los que un ingeniero escéptico llegó a sacarle valor real a los agentes de código, contados sin hype.
+- [[Praveen Neppalli Naga - Agentic Pods en Uber]]: Cómo Uber junta a un ingeniero con un experto de negocio para lanzar un agente en dos semanas.
 - [[Rachel Laycock - Why are good developers so wary of agentic development]]: Por qué los buenos developers frenan con los agentes: que algo esté construido no significa que funcione en producción.
 - [[Runroom - AI Dojo y antipatrones de Augmented Coding Patterns]]: Una práctica grupal (randori) para construir con Claude y después revisar la sesión contra antipatrones conocidos.
 - [[SEVEN-G - AI Consulting (Fernando García Varela)]]: Portal con metodologías abiertas para decidir dónde invertir en IA, gobernar cada caso de uso y medir el valor real.
