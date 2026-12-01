@@ -37,7 +37,7 @@ lecturas_rapidas:
     titulo: "Panorama general"
     minutos: 15
     perfil: [tecnico, producto, cultura-organizacion]
-    descripcion: "Una lectura de producto, cultura, medición, roles y técnica."
+    descripcion: "Una lectura de producto, cultura, medición, equipos y técnica."
     items:
       - ficha: "Félix López - ProtoAIpos"
         por_que: "Prototipar con IA antes de decidir qué construir."
@@ -45,8 +45,8 @@ lecturas_rapidas:
         por_que: "El costo cognitivo de usar IA de forma intensiva."
       - ficha: "Dan Shipper - We need to change how we measure AI"
         por_que: "Por qué los benchmarks no alcanzan para medir utilidad."
-      - ficha: "Boris Cherny - Cinco arquetipos de roles de producto"
-        por_que: "Cinco arquetipos posibles para los roles de producto."
+      - ficha: "Jeff Gothelf - Cómo dar a un equipo autoridad para rediseñar su trabajo"
+        por_que: "Cuatro pasos para que un equipo rediseñe su propio trabajo con IA."
       - ficha: "Santi - Cuándo usar un workflow y cuándo un agente"
         por_que: "Workflow o agente: cuándo conviene cada uno. En español."
 
@@ -155,6 +155,8 @@ recorridos:
     para_profundizar:
       - ficha: "liqueed - Programa AI Champion"
         por_que: "Nuestro programa de dos días para champions."
+      - ficha: "Anthropic - Working with AI"
+        por_que: "66 entrevistas en 58 empresas: el mayor valor vino de reorganizar roles y flujos."
 
   - id: gobernanza-sin-frenar
     titulo: "Gobernanza"
@@ -173,3 +175,5 @@ recorridos:
     para_profundizar:
       - ficha: "GDS - AI Playbook for the UK Government"
         por_que: "Diez principios para usar IA en el gobierno británico."
+      - ficha: "Sergii Makarevych - Agentic evals"
+        por_que: "Cómo comprobar qué cambió un agente y si lo repite, antes de darle permisos."

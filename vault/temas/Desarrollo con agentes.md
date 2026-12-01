@@ -46,6 +46,7 @@ Cómo se trabaja con agentes de código: workflows, calidad, tests, CI, slop.
 - [[Kun Chen - Los cuatro tipos de validación en CI]]: Separar cuatro tipos de validación y correr cada uno en el momento justo, porque correr todo en cada PR no escala a la velocidad de los agentes.
 - [[Lenny's Podcast - Coding is solved, now what (Simon Willison)]]: Simon Willison sobre qué cambió en la ingeniería de software con los agentes de código y qué sigue siendo trabajo humano. _(resumido-parcial)_
 - [[Lorna Suriano - Cuál es el número óptimo de agentes]]: Reglas para elegir entre un agente, varios en paralelo o un pipeline, a partir de cuatro estudios.
+- [[Maarten Grootendorst - A Visual Guide to Agent Harnesses]]: Comparación visual de cuatro harnesses de código abierto a partir de su código.
 - [[Maggie Appleton - One Developer, Two Dozen Agents, Zero Alignment]]: Los agentes de código están pensados para una persona sola, y el problema ahora es alinearse en equipo.
 - [[Mark Ajzenstadt - Prácticas de ingeniería antes que skills y subagentes]]: Lo que hace funcionar a los agentes que escriben código son prácticas de ingeniería de siempre, no más skills y subagentes.
 - [[Martin Fowler - Exploring Generative AI]]: Serie viva de notas sobre cómo la IA generativa cambia el desarrollo de software.
@@ -63,6 +64,8 @@ Cómo se trabaja con agentes de código: workflows, calidad, tests, CI, slop.
 - [[Santi - Harness Engineering explicado desde cero]]: Introducción desde cero al harness engineering: las piezas del sistema que rodea al modelo y por qué hay que medirlo y mejorarlo. _(resumido-parcial)_
 - [[Seba Campanario - Post de X sin capturar]]: Post de la notebook de transformación con IA, todavía sin capturar. _(pendiente-captura)_
 - [[Sebastian Raschka - Components of a Coding Agent]]: Qué piezas, además del modelo, hacen funcionar a un agente de código.
+- [[Sergii Makarevych - Eval-driven development]]: Escribir las evals antes de construir y usarlas para elegir modelo, retrieval y diseño.
+- [[Sergii Makarevych - How to write and test agent skills with evals]]: Medir si un agente sigue una skill y si seguirla mejora el resultado.
 - [[Simon Willison - Three LLM inflection points in twelve months]]: Tres saltos de capacidad de los agentes de código en doce meses, para recalibrar qué es posible hoy.
 - [[Uber - How Uber Evals 1 Million Agent Skill Invocations]]: Cómo Uber distribuye, evalúa y mejora más de 5.000 skills de agentes en toda la empresa.
 - [[Uber - Running a Software Factory Efficiently]]: Cómo Uber controla el costo de su fábrica de software con agentes sin frenar la adopción.
