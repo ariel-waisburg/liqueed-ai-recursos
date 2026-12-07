@@ -18,6 +18,7 @@ Cómo funcionan por dentro los modelos y los sistemas de ML en producción.
 - [[Maarten Grootendorst - A Visual Guide to Agent Harnesses]]: Comparación visual de cuatro harnesses de código abierto a partir de su código.
 - [[Matt Pocock - Full Walkthrough Workflow for AI Coding]]: Workshop de Matt Pocock con un flujo completo para programar con agentes, de una idea ambigua a un PRD, issues en vertical slices e implementación con TDD.
 - [[roadmap.sh - AI Engineer Roadmap]]: Roadmap interactivo y comunitario para volverse AI engineer: LLMs, prompting, seguridad, embeddings, bases vectoriales, RAG, agentes, multimodal y MCP.
+- [[Santi - Agentes de IA 101]]: Qué es un agente y de qué piezas está hecho, en español y sin pedir programación.
 - [[Sebastian Raschka - A Visual Guide to Attention Variants]]: Guía visual de las variantes de atención que usan los LLM actuales.
 - [[Sebastian Raschka - Components of a Coding Agent]]: Qué piezas, además del modelo, hacen funcionar a un agente de código.
 - [[Simon Willison - Three LLM inflection points in twelve months]]: Tres saltos de capacidad de los agentes de código en doce meses, para recalibrar qué es posible hoy.

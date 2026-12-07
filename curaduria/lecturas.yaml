@@ -17,21 +17,21 @@
 # Textos (pedido de Ari, 25/11/2026): cortos, sobrios y verificables. Nada que suponga la etapa de la
 # organización de quien lee ni prometa resultados. `minutos` va en la tarjeta, no en el título.
 
-revisado: 2026-12-01
+revisado: 2026-12-07
 
 lecturas_rapidas:
   - id: adopcion-10
     titulo: "Adopción de IA"
     minutos: 10
     perfil: [tecnico, producto, cultura-organizacion]
-    descripcion: "Champions, agentes construidos con cada área y primeros pasos."
+    descripcion: "Champions, agentes construidos con cada área y señales de adopción en empresas grandes."
     items:
       - ficha: "Abundly - The Power of Anointing Gen AI Champions"
         por_que: "El rol de los champions en la adopción."
       - ficha: "Praveen Neppalli Naga - Agentic Pods en Uber"
         por_que: "Ingenieros y expertos de negocio construyen agentes juntos en dos semanas."
-      - ficha: "Matías Frydman - Cinco pasos para adoptar IA en un área"
-        por_que: "Cinco pasos para empezar en un área. En español."
+      - ficha: "Aaron Levie - Lo que dicen los líderes de IT sobre agentes"
+        por_que: "Qué escuchó el CEO de Box, en una semana de reuniones, sobre agentes en empresas grandes."
 
   - id: variado-15
     titulo: "Panorama general"
@@ -115,6 +115,8 @@ recorridos:
     para_profundizar:
       - ficha: "Sherif Mansour - First principles PM in the AI era"
         por_que: "Entrevista sobre el trabajo de producto con IA."
+      - ficha: "Santi - Agentes de IA 101"
+        por_que: "Qué es un agente y de qué piezas está hecho. En español."
 
   - id: tecnico-escalar-agentes
     titulo: "Técnico y CTO"
@@ -135,6 +137,8 @@ recorridos:
     para_profundizar:
       - ficha: "Geoffrey Litt - Understanding is the new bottleneck"
         por_que: "Técnicas para entender el código que escriben los agentes."
+      - ficha: "Stanford - CS 329Z Engineering AI Agents"
+        por_que: "Curso de Stanford para construir y evaluar sistemas con agentes."
 
   - id: cultura-adopcion-social
     titulo: "Cultura y RR. HH."
@@ -162,7 +166,7 @@ recorridos:
     titulo: "Gobernanza"
     perfil: [cultura-organizacion, tecnico, producto]
     madurez: escalando
-    descripcion: "Regulación europea, guías de cumplimiento y marcos de gestión de riesgos."
+    descripcion: "Regulación europea, guías de cumplimiento, marcos de riesgo y controles ante ataques automatizados con IA."
     pasos:
       - ficha: "Comisión Europea - Ley de IA"
         por_que: "Niveles de riesgo, obligaciones y calendario."
@@ -172,6 +176,8 @@ recorridos:
         por_que: "Marco para gobernar sistemas con agentes."
       - ficha: "NIST - Perfil de IA generativa del AI RMF"
         por_que: "Doce riesgos de la IA generativa y acciones para gestionarlos."
+      - ficha: "FBI IC3 - Cyber Actors Use Super Intelligence to Automate Attacks"
+        por_que: "Cómo se ven los ataques automatizados con IA y qué controles y registros pide el FBI."
     para_profundizar:
       - ficha: "GDS - AI Playbook for the UK Government"
         por_que: "Diez principios para usar IA en el gobierno británico."

@@ -45,9 +45,9 @@ Un criterio simple para elegir entre un workflow y un agente: si los pasos se pu
 - La clave, en sus palabras, es "darle autonomía al modelo solo cuando realmente la necesitás". Cuanto más se pueda resolver con lógica definida en código, más fácil va a ser controlar, probar y mantener el sistema.
 
 ## Relacionado
+- [[Santi - Agentes de IA 101]]
 - [[Santi - Flujo para construir software con agentes]]
 - [[Santi - Harness Engineering explicado desde cero]]
-- [[OpenAI - A practical guide to building agents]]
 
 ## Mis notas
 

@@ -34,7 +34,7 @@ Límites del conector (al 24/11/2026): 30 lecturas por minuto y 1000 por día.
 | Marty Cagan | https://www.svpg.com/feed/ | 06/11/2026 | confiable | Semanal | |
 | Roman Pichler | https://www.romanpichler.com/feed/ | 24/11/2026 | confiable | Semanal | Desde el box, curl da timeout: leer con web fetch. |
 | Aaron Levie | Sin blog ni feed. X: @levie (id `914061`) | 23/11/2026 (X) | confiable | Diaria (por la lista Tech) | Ya es miembro de la lista Tech. Publica posts largos de opinión sobre agentes en la empresa: casi siempre sin datos, por eso puntúan bajo en evidencia. |
-| Addy Osmani | https://addyosmani.com/rss.xml y https://addyo.substack.com/feed | 14/09/2026 (blog), 14/10/2026 (Substack) | confiable | Semanal | |
+| Addy Osmani | https://addyosmani.com/rss.xml y https://addyo.substack.com/feed | 14/09/2026 (blog), 14/10/2026 (Substack) | confiable | Semanal | También publica artículos en X que no salen en su RSS ni en su Substack (p. ej. el del 02/12/2026). Leerlo también por la lista Tech. |
 | Birgitta Böckeler | https://birgitta.info/feed.xml | 20/10/2026 | confiable | Semanal | También publica en martinfowler.com. Ese feed (https://martinfowler.com/feed.atom) atribuye todo a Martin Fowler: el autor real está en `<address class='name'>` de cada página. Leerlo completo, porque otros autores de Thoughtworks también suelen calificar. |
 | Thinking Inc | Sin RSS. Sitemap: https://thinking.inc/sitemap-0.xml | Sin fecha por página (el sitemap tiene un único `lastmod`, 12/11/2026) | a prueba | Mensual | Detectar páginas nuevas comparando el sitemap con la corrida anterior; la fecha real está en el `datePublished` del JSON-LD de cada página. Contenido de consultora, orientado a SEO: verificar las estadísticas que cita antes de usarlas. Ya hay una ficha suya en el vault. |
 | Jurgen Appelo | https://substack.jurgenappelo.com/feed | 14/10/2026 | confiable | Semanal | La URL `jurgenappelo.substack.com/feed` da error ("invite-only"): usar la de arriba. |
@@ -63,6 +63,12 @@ Entran con la misma rúbrica que el resto: si son el mejor recurso del tema, aun
 ## Otras fuentes ya presentes en el vault (semilla, a prueba)
 
 Se suman al relevamiento cuando Ari lo confirme: martinfowler.com, Anthropic, HumanLayer, Sebastian Raschka, Age of Product (Stefan Wolpers), McKinsey.
+
+## Sumadas por Ari el 07/12/2026 (digest del 07/12)
+
+| Fuente | Feed o método verificado | Último ítem al 07/12/2026 | Estado | Cadencia | Notas |
+|---|---|---|---|---|---|
+| Every (every.to) | Sitio https://every.to; no verificamos un feed en esta carga (seguir también por la lista Tech) | 30/11/2026 (Laura Entis, *Five setups for getting AI to write like you*) | a prueba | Semanal | Medio que vende un producto propio. Vigilar el tono comercial y aplicar la penalización de la rúbrica cuando corresponda. |
 
 ## Pendientes
 
