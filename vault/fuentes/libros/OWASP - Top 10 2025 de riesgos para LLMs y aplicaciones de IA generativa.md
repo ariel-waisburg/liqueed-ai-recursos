@@ -11,7 +11,7 @@ temas:
   - gobernanza-ia
   - agentes-y-evals
 tags:
-  - calidad-y-evals
+  - seguridad-ia
 perfil:
   - tecnico
 madurez: experimentando

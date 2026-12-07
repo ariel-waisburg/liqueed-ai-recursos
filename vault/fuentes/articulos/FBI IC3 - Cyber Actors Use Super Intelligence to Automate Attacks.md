@@ -10,7 +10,7 @@ guardado: 2026-12-07
 temas:
   - gobernanza-ia
 tags:
-  - calidad-y-evals
+  - seguridad-ia
   - delegacion-y-supervision
 perfil:
   - tecnico
