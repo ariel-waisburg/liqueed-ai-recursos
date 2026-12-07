@@ -6,9 +6,48 @@ Registro de los bookmarks de X de Ari que ya pasaron por la rúbrica, para que c
 - **Decisiones:** `candidato` (entró al digest del día, con su número), `para próximas semanas` (supera o roza el umbral pero quedó fuera del tope de 15 de la primera pasada) y `descartado` (con el motivo). Después de la respuesta de Ari, los `candidato` pasan a `aprobado por Ari (fecha), con ficha` o `rechazado por Ari (fecha)`.
 - Cuando el motivo dice "3,xx", es el puntaje con la rúbrica; si no, el bookmark no pasó un filtro de entrada.
 - **Resultado de la primera pasada:** 13 candidatos, 2 para próximas semanas y 381 descartados. El 01/12/2026 Ari aprobó 10 de los 13 candidatos y rechazó 3 (n.º 2, 7 y 8 del digest).
+- **Segunda revisión:** 07/12/2026. El conector devolvió 99 bookmarks en una sola página (sin carpetas); 38 eran nuevos: 2 candidatos (digest 2026-12-07, n.º 3 y 4) y 36 descartados. Las filas nuevas van arriba de la tabla.
 
 | ID | Autor | Fecha del post | Revisado | Decisión | Motivo |
 |---|---|---|---|---|---|
+| 2129731793741828515 | @fmontes | 2026-12-07 | 2026-12-07 | descartado | recomendación de una herramienta de dictado, sin evaluación |
+| 2129711572658626886 | @Apuntes_ | 2026-12-06 | 2026-12-07 | descartado | anécdota de un tercero, sin fuente verificable |
+| 2129511295091122634 | @pablosanchezmv | 2026-12-06 | 2026-12-07 | descartado | pregunta, sin contenido |
+| 2129603790655353147 | @renapiermarini | 2026-12-06 | 2026-12-07 | descartado | setup personal de bots |
+| 2129628165794349088 | @PabloSabbatella | 2026-12-06 | 2026-12-07 | candidato | digest 2026-12-07 n.º 4 (3,70): lleva al artículo de Santi "Agentes de IA 101" |
+| 2129004727073636769 | @SebastianArcosR | 2026-12-05 | 2026-12-07 | descartado | opinión; el curso que cita es la n.º 3 del digest 2026-12-07 |
+| 2128926560379982040 | @ryangrowthh | 2026-12-04 | 2026-12-07 | descartado | no trata sobre IA |
+| 2128928386970255681 | @bot | 2026-12-04 | 2026-12-07 | descartado | anuncio de producto |
+| 2128943296688877774 | @TeatroColon | 2026-12-04 | 2026-12-07 | descartado | no trata sobre IA aplicable a corporaciones (tema personal, ocio u otro rubro) |
+| 2128943687074037858 | @spoopysofi | 2026-12-04 | 2026-12-07 | descartado | no trata sobre IA aplicable a corporaciones (tema personal, ocio u otro rubro) |
+| 2128508139502972993 | @Nona_xai | 2026-12-03 | 2026-12-07 | descartado | lista de engagement (skills de diseño) |
+| 2128496938261913925 | @amigafreelance | 2026-12-03 | 2026-12-07 | descartado | búsqueda laboral |
+| 2125616243294032197 | @stefiadam_ | 2026-11-25 | 2026-12-07 | descartado | marca personal, no trata sobre IA |
+| 2128617358491349155 | @santtiagom_ | 2026-12-03 | 2026-12-07 | candidato | digest 2026-12-07 n.º 3 (3,90): curso CS 329Z de Stanford |
+| 2128151261417500753 | @ignaprados | 2026-12-02 | 2026-12-07 | descartado | tip de diseño web con IA, sin desarrollo |
+| 2128167432015753572 | @ignaprados | 2026-12-02 | 2026-12-07 | descartado | demo |
+| 2128230495284814010 | @guidolac | 2026-12-02 | 2026-12-07 | descartado | tip breve |
+| 2128408062109044914 | @GabrielGruber | 2026-12-03 | 2026-12-07 | descartado | no trata sobre IA |
+| 2127941302902051234 | @NayeliMatra | 2026-12-02 | 2026-12-07 | descartado | finanzas personales |
+| 2127776837413560618 | @liam_fallen | 2026-12-01 | 2026-12-07 | descartado | uso personal de un asistente, tono de engagement |
+| 2128207123431797100 | @ericzakariasson | 2026-12-02 | 2026-12-07 | descartado | 3,10: buenas prácticas para bots de equipo, centrado en Grok Bot (−0,5) |
+| 2128117692502569446 | @nahuelCierii | 2026-12-02 | 2026-12-07 | descartado | experiencia personal con un producto |
+| 2128147173078434302 | @nachomon | 2026-12-02 | 2026-12-07 | descartado | tips de uso de un producto |
+| 2127959384353599828 | @joacode_ | 2026-12-02 | 2026-12-07 | descartado | pregunta, sin contenido |
+| 2128134475250827449 | @benln | 2026-12-02 | 2026-12-07 | descartado | promoción de producto |
+| 2127847133885682120 | @mario_tsx | 2026-12-01 | 2026-12-07 | descartado | pregunta, sin contenido |
+| 2127956379902046358 | @c_calabro | 2026-12-02 | 2026-12-07 | descartado | respuesta con link a un setup personal |
+| 2127953216985793001 | @BataFilippini | 2026-12-02 | 2026-12-07 | descartado | setup personal |
+| 2126666024699195488 | @silentguyy66 | 2026-11-28 | 2026-12-07 | descartado | guía de uso personal de un producto, tono de engagement |
+| 2125600407682466187 | @Mahaximus_ | 2026-11-25 | 2026-12-07 | descartado | engagement |
+| 2126352203266863427 | @liam_fallen | 2026-11-27 | 2026-12-07 | descartado | engagement |
+| 2127894692390113680 | @juliandeangeIis | 2026-12-01 | 2026-12-07 | descartado | resumen en imagen sobre agentes personales, sin texto evaluable |
+| 2127760345057894575 | @aguscruiz | 2026-12-01 | 2026-12-07 | descartado | no trata sobre IA |
+| 2127244150118453565 | @giancarlobrusca | 2026-11-30 | 2026-12-07 | descartado | no trata sobre IA aplicable a corporaciones (tema personal, ocio u otro rubro) |
+| 2127419567014310162 | @charriceclurxs | 2026-11-30 | 2026-12-07 | descartado | no trata sobre IA aplicable a corporaciones (tema personal, ocio u otro rubro) |
+| 1998814909661065710 | @pukakarucha | 2025-12-10 | 2026-12-07 | descartado | no trata sobre IA aplicable a corporaciones (tema personal, ocio u otro rubro) |
+| 2127367217855566164 | @ferminrp | 2026-11-30 | 2026-12-07 | descartado | skill de hobby (mapas) |
+| 2127440841912549480 | @ferminrp | 2026-11-30 | 2026-12-07 | descartado | captura de un post de terceros sin link a la fuente |
 | 2126754224843473374 | @poteto | 2026-11-28 | 2026-11-30 | descartado | post corto de prompts, sin desarrollo |
 | 2126040564911001694 | @MathiasChu | 2026-11-26 | 2026-11-30 | descartado | especulativo (singularidad), cifras sin fuente |
 | 2126053074330349963 | @keyserfaty | 2026-11-26 | 2026-11-30 | descartado | opinión breve sobre comercio agéntico, sin desarrollo |
