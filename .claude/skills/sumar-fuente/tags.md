@@ -6,7 +6,7 @@ Cada fuente lleva en `tags` **de 1 a 3 conceptos** de la tabla de abajo, y nada 
 - **No** va el tipo (`articulo`, `post`, `video`…): ya está en `tipo` y en la carpeta.
 - Las páginas de tema (`vault/temas/`) llevan `tags: []`.
 
-El vocabulario es cerrado a propósito (20 conceptos): así cada tag agrupa varias fuentes y la navegación por tags sirve. Antes de proponer un concepto nuevo, buscá uno equivalente acá. Si de verdad no hay ninguno, **no lo agregues solo**: usá el más cercano y proponéselo a Ari en el informe final, con su definición y qué fuentes lo usarían.
+El vocabulario es cerrado a propósito (21 conceptos): así cada tag agrupa varias fuentes y la navegación por tags sirve. Antes de proponer un concepto nuevo, buscá uno equivalente acá. Si de verdad no hay ninguno, **no lo agregues solo**: usá el más cercano y proponéselo a Ari en el informe final, con su definición y qué fuentes lo usarían.
 
 ## Conceptos
 
@@ -31,4 +31,5 @@ El vocabulario es cerrado a propósito (20 conceptos): así cada tag agrupa vari
 | mlops | Operación de sistemas de machine learning en producción. | mlops |
 | priorizacion-y-casos-de-uso | Identificar, priorizar o describir casos de uso concretos; decidir qué vale la pena construir. | casos-de-uso, caso-de-uso, priorizacion |
 | roles-y-carrera | Roles nuevos o que cambian con la IA, trayectorias, contratación (incluye forward deployed engineering). | roles, carrera, forward-deployed-engineering |
+| seguridad-ia | Seguridad de sistemas con IA: ataques (también los que usan agentes), permisos, secretos, inyección de prompts, controles y registros. | |
 | workflows-con-agentes | Flujos de trabajo concretos con agentes, incluido el desarrollo guiado por especificaciones. | workflow, spec-driven-development |
