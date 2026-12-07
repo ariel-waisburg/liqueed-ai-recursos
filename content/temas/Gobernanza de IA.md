@@ -14,6 +14,7 @@ Marcos para decidir, gobernar y medir el valor de la IA.
 - [[Agility at Scale - Priorización de casos de uso de IA]]: Marco para encontrar casos de uso de IA y elegir los pocos que vale la pena financiar.
 - [[Anthropic - Working with AI]]: Entrevistas en 58 empresas clientes de Anthropic: el mayor valor apareció al reorganizar roles y flujos.
 - [[Comisión Europea - Ley de IA]]: Página oficial del Reglamento europeo de IA: niveles de riesgo, obligaciones y calendario actualizado tras el AI Omnibus.
+- [[FBI IC3 - Cyber Actors Use Super Intelligence to Automate Attacks]]: Alerta del FBI e IC3: cómo se ven los ataques automatizados con agentes y qué controles y registros pide.
 - [[Félix López - Nuestra estrategia para la adopción de IA]]: Cómo una organización de ingeniería de más de 100 personas, con restricciones fuertes de datos y seguridad, se organizó para ser "AI First".
 - [[GDS - AI Playbook for the UK Government]]: Diez principios y un modelo de responsabilidades para usar IA de forma segura en una gran organización.
 - [[Hustle Badger - AI Maturity Model]]: Herramienta para medir qué tan preparada está una organización para usar IA.

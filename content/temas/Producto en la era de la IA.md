@@ -10,6 +10,7 @@ Qué cambia en el rol de producto, qué vale la pena construir y cómo decidir c
 
 ## Fuentes
 
+- [[Addy Osmani - Your Ambition is your Agent's Bottleneck]]: Escalera 2x a 100x: a cierta escala el cuello de botella es verificar, decidir y descartar, no generar.
 - [[AI Engineering from Scratch - Learning paths]]: Sitio abierto y gratuito con lecciones prácticas de ingeniería de IA, organizadas en rutas de aprendizaje.
 - [[Boris Cherny - Cinco arquetipos de roles de producto]]: A medida que ingeniería, producto, diseño y datos se funden, los roles se definen menos por función y más por arquetipo.
 - [[Christina Wodtke - I'll Know It When I Build It]]: Construir con IA como forma de descubrir qué querés, en vez de especificarlo antes.
@@ -22,6 +23,7 @@ Qué cambia en el rol de producto, qué vale la pena construir y cómo decidir c
 - [[John Cutler - TBM 420 The AI Playbook Puzzle]]: La IA amplifica las prácticas que ya existen: el trabajo es separar las que estaban rotas, las buenas y las que solo tenían sentido con restricciones viejas.
 - [[John Suh - Agent platform of 2027]]: Visión de una plataforma de agentes como sistema operativo de la capa de aplicación: actores, filesystem compartido, inbox, listeners y apps que cada usuario modifica.
 - [[João Pinho - Product management in the AI era, for realists]]: Curso gratuito y autoguiado para PMs que sienten que van atrasados con la IA y no saben qué aprender primero.
+- [[Laura Entis - Five setups for getting AI to write like you]]: Cinco formas, con prompts, de trabajar la escritura con IA según el criterio de quien escribe.
 - [[Maggie Appleton - One Developer, Two Dozen Agents, Zero Alignment]]: Los agentes de código están pensados para una persona sola, y el problema ahora es alinearse en equipo.
 - [[Marty Cagan - AI and the Future of the Product Role]]: El modelo operativo de cada empresa define qué significa 'product manager', y la IA está haciendo explotar esa ambigüedad.
 - [[Roman Pichler - Why Product Management is Still Hard]]: Aunque la IA da herramientas nuevas, producto sigue fallando por brechas de conocimiento y por falta de apoyo de la organización.

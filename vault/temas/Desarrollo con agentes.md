@@ -13,6 +13,7 @@ Cómo se trabaja con agentes de código: workflows, calidad, tests, CI, slop.
 ## Fuentes
 
 - [[Addy Osmani - Critical thinking when agents do the work]]: Cómo sostener el pensamiento crítico cuando casi todo el trabajo pasa por agentes, sin dejar de usarlos. _(resumido-parcial)_
+- [[Addy Osmani - Your Ambition is your Agent's Bottleneck]]: Escalera 2x a 100x: a cierta escala el cuello de botella es verificar, decidir y descartar, no generar.
 - [[Agent Skills - Especificación abierta]]: Especificación abierta de Agent Skills: carpetas con instrucciones y scripts que un agente carga solo cuando las necesita. _(resumido-parcial)_
 - [[AI Engineering from Scratch - Learning paths]]: Sitio abierto y gratuito con lecciones prácticas de ingeniería de IA, organizadas en rutas de aprendizaje. _(resumido-parcial)_
 - [[Alvaro - De revisar cada cambio a coordinar seis agentes]]: Relato en primera persona de cómo pasó de revisar cambio por cambio en Cursor a coordinar seis agentes en paralelo. _(resumido-parcial)_
@@ -67,6 +68,7 @@ Cómo se trabaja con agentes de código: workflows, calidad, tests, CI, slop.
 - [[Sergii Makarevych - Eval-driven development]]: Escribir las evals antes de construir y usarlas para elegir modelo, retrieval y diseño.
 - [[Sergii Makarevych - How to write and test agent skills with evals]]: Medir si un agente sigue una skill y si seguirla mejora el resultado.
 - [[Simon Willison - Three LLM inflection points in twelve months]]: Tres saltos de capacidad de los agentes de código en doce meses, para recalibrar qué es posible hoy.
+- [[Stanford - CS 329Z Engineering AI Agents]]: Curso de otoño 2026 de Stanford para construir, evaluar y proteger sistemas con agentes.
 - [[Uber - How Uber Evals 1 Million Agent Skill Invocations]]: Cómo Uber distribuye, evalúa y mejora más de 5.000 skills de agentes en toda la empresa.
 - [[Uber - Running a Software Factory Efficiently]]: Cómo Uber controla el costo de su fábrica de software con agentes sin frenar la adopción.
 - [[Vincent Koc - Making OpenClaw CI faster and 95% cheaper]]: Cómo el proyecto OpenClaw bajó un 95% el costo estimado de CI cuando los agentes multiplicaron tests, jobs y reintentos. _(resumido-parcial)_

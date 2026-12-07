@@ -47,8 +47,11 @@ Un camino de cinco pasos para que un líder de área empiece a usar IA en serio:
 - [[Agility at Scale - Priorización de casos de uso de IA]]
 - [[Will Larson - Facilitating AI adoption at Imprint]]
 
+> [!note] Nota de captura
+> El post original está en LinkedIn y, sin sesión, redirige a la pantalla de registro. El 07/12 buscamos una versión pública (blog, Medium, Substack, un artículo o un post en X) y no encontramos una. Por eso salió de la lectura rápida adopcion-10; la ficha sigue en el vault.
+
 ## Mis notas
 
 
 ## Texto original
-_(Resumido a partir del post completo. No se leyó el artículo de Every que comenta.)_
+Resumido a partir del post completo. No se leyó el artículo de Every que comenta. El original está en LinkedIn y, sin sesión, redirige al registro; el 07/12 no encontramos una versión pública.

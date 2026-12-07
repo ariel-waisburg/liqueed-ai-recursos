@@ -42,12 +42,14 @@ Cómo se diseñan, evalúan y operan agentes.
 - [[Praveen Neppalli Naga - Agentic Pods en Uber]]: Cómo Uber junta a un ingeniero con un experto de negocio para lanzar un agente en dos semanas.
 - [[Primo - Cómo evitamos que el AI slop arruine nuestros tests]]: Cómo un equipo argentino-mexicano les enseñó a sus agentes de código a escribir tests que valgan la pena.
 - [[roadmap.sh - AI Engineer Roadmap]]: Roadmap interactivo y comunitario para volverse AI engineer: LLMs, prompting, seguridad, embeddings, bases vectoriales, RAG, agentes, multimodal y MCP.
+- [[Santi - Agentes de IA 101]]: Qué es un agente y de qué piezas está hecho, en español y sin pedir programación.
 - [[Santi - Cuándo usar un workflow y cuándo un agente]]: La diferencia entre un workflow y un agente está en quién decide el siguiente paso; autonomía solo cuando hace falta.
 - [[Santi - Harness Engineering explicado desde cero]]: Introducción desde cero al harness engineering: las piezas del sistema que rodea al modelo y por qué hay que medirlo y mejorarlo.
 - [[Sergii Makarevych - Agentic evals]]: Evaluar a un agente por lo que cambió y por si lo resuelve siempre, antes de darle permisos.
 - [[Sergii Makarevych - Eval-driven development]]: Escribir las evals antes de construir y usarlas para elegir modelo, retrieval y diseño.
 - [[Sergii Makarevych - Evals how to know whether an AI system actually works]]: Introducción a las evals en lenguaje llano: armar pruebas, calificar y validar al evaluador.
 - [[Sergii Makarevych - How to write and test agent skills with evals]]: Medir si un agente sigue una skill y si seguirla mejora el resultado.
+- [[Stanford - CS 329Z Engineering AI Agents]]: Curso de otoño 2026 de Stanford para construir, evaluar y proteger sistemas con agentes.
 - [[Uber - How Uber Evals 1 Million Agent Skill Invocations]]: Cómo Uber distribuye, evalúa y mejora más de 5.000 skills de agentes en toda la empresa.
 - [[Uber - Running a Software Factory Efficiently]]: Cómo Uber controla el costo de su fábrica de software con agentes sin frenar la adopción.
 - [[Vercel - Agents are users, so your software needs evals]]: Si los agentes usan tu software en nombre de las personas, hay que medir qué tan bien completan tareas con él.
