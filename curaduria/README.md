@@ -9,6 +9,7 @@ Configuración de curaduría que leen las corridas automáticas de Faro (el bot 
 | [revision-perfil-madurez.md](revision-perfil-madurez.md) | Perfiles y madureces asignados en lote a fichas existentes, para que Ari los revise. |
 | [fuentes.md](fuentes.md) | Registro de fuentes: la lista de X "Tech" y los referentes con su feed verificado, estado y cadencia. |
 | `digests/` | Un archivo por digest semanal (`AAAA-MM-DD.md`), con las candidatas y lo que decidió Ari. |
+| [marcadores.yaml](marcadores.yaml) | Dónde quedó cada fuente (feeds, lista Tech, bookmarks, bandeja) en la última corrida, para que la siguiente lea solo lo nuevo. Se actualiza en el mismo PR que el digest. |
 
 ## Decisiones aprobadas por Ari (24/11/2026)
 
