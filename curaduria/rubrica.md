@@ -134,6 +134,17 @@ Las páginas `/lecturas-rapidas` y `/recorridos-recomendados` salen de [lecturas
 - **Lecturas rápidas y recorridos:** al final del digest, cambios numerados a `curaduria/lecturas.yaml` (ver sección 4). Lo que Ari aprueba se aplica en el mismo PR de las fichas.
 - **Registro:** cada digest se guarda en `curaduria/digests/AAAA-MM-DD.md`, con las decisiones de Ari. Si Ari rechaza puntajes altos o rescata bajos, se recalibra la rúbrica.
 
+### Eficiencia de la corrida
+
+Para que el digest semanal no relea lo que ya revisó (10/12/2026, a partir de buenas prácticas de uso de Grok Bot):
+
+- **Marcadores:** antes de leer fuentes, leer [marcadores.yaml](marcadores.yaml). Cada fuente se lee solo desde su marcador. Al terminar, actualizar el archivo en el mismo PR que el digest. Una lectura que falla no mueve el marcador.
+- **Bookmarks:** la API de bookmarks no tiene `since_id`. Paginar desde la primera página y cortar apenas una página trae solo IDs que ya están en `bookmarks-revisados.md`.
+- **Lista Tech:** reusar los miembros cacheados (refrescar cada 4 semanas) y pedir posts desde el último ID visto.
+- **Feeds:** bajarlos con curl o web fetch y quedarse con título, link y fecha; abrir el artículo completo solo si pasa los filtros de entrada.
+- **Corte:** si un mismo paso falla dos veces, anotarlo en "Bloqueos y notas de la corrida" y seguir con las otras fuentes. No reintentar en bucle.
+- **Subagentes:** la corrida del digest trabaja sola; no abre subagentes para pasos chicos.
+
 ## Preguntas abiertas (pendientes de Ari)
 
 - Posts sueltos de X: ¿entran como ficha o solo si linkean a algo más profundo? Mientras tanto, regla de arriba.

@@ -1,0 +1,148 @@
+# Marcadores de lectura de la curaduría
+#
+# Dónde quedó cada fuente en la última corrida del digest, para que la siguiente
+# lea solo lo nuevo. Lo actualiza cada corrida del digest semanal y lo sube en el
+# mismo PR que el digest. Está fuera de vault/: no llega al sitio.
+#
+# Reglas:
+# - Cada corrida lee, por fuente, solo lo publicado después de `ultimo_item`.
+#   Si `ultimo_item` es null, usa la ventana de 7 días anterior a la corrida.
+# - Una lectura que falla no mueve el marcador: se deja como estaba y se anota
+#   el error en `nota` y en "Bloqueos y notas de la corrida" del digest.
+# - Si una fuente no publicó nada nuevo, el marcador no cambia; solo se
+#   actualiza `revisado_en`.
+# - Lista Tech: `ultimo_post_id` es el ID más alto visto. Se usa como `since_id`
+#   en las búsquedas (o, si la búsqueda no lo acepta, `start_time` con `revisado_en`).
+# - Bookmarks: no hay `since_id` en la API de bookmarks. Se pagina desde la
+#   primera página y se corta apenas una página trae solo IDs que ya están en
+#   curaduria/bookmarks-revisados.md. Ese archivo sigue siendo el registro
+#   completo de IDs revisados.
+# - Miembros de la lista Tech: se reusan los cacheados; se vuelven a pedir solo
+#   si pasaron más de 28 días desde `miembros_cache_fecha`.
+
+actualizado_en: 2026-12-10
+nota_inicial: >-
+  Valores iniciales tomados de las columnas "Último ítem" de fuentes.md y de las
+  notas del digest 2026-12-07. Donde no había un dato confiable de la última
+  corrida, el marcador queda en null y la corrida del 14/12 lo completa.
+
+x:
+  bookmarks:
+    revisado_en: 2026-12-07
+    registro: curaduria/bookmarks-revisados.md
+    ids_revisados: 434
+    id_mas_alto_revisado: "2129731793741828515"
+  lista_tech:
+    lista_id: "2042208628715692293"
+    revisado_en: 2026-12-07
+    ultimo_post_id: null
+    miembros_cache: /workspace/tech_members.json
+    miembros_cache_fecha: 2026-11-30
+    miembros: 185
+
+bandeja_faro:
+  revisado_en: 2026-12-07
+  nota: Solo dos mails de bienvenida de Thinking With You (01/12 y 04/12).
+
+feeds:
+  - fuente: Henrik Kniberg (YouTube)
+    url: https://www.youtube.com/feeds/videos.xml?channel_id=UCW0cG4zyFG8oKAlOom4KonQ
+    ultimo_item: null
+    ultimo_url: null
+    revisado_en: 2026-12-07
+  - fuente: Marty Cagan (SVPG)
+    url: https://www.svpg.com/feed/
+    ultimo_item: 2026-11-06
+    ultimo_url: null
+    revisado_en: 2026-12-07
+  - fuente: Roman Pichler
+    url: https://www.romanpichler.com/feed/
+    ultimo_item: 2026-11-24
+    ultimo_url: null
+    revisado_en: 2026-12-07
+  - fuente: Addy Osmani (blog)
+    url: https://addyosmani.com/rss.xml
+    ultimo_item: 2026-09-14
+    ultimo_url: null
+    revisado_en: 2026-12-07
+  - fuente: Addy Osmani (Substack)
+    url: https://addyo.substack.com/feed
+    ultimo_item: 2026-10-14
+    ultimo_url: null
+    revisado_en: 2026-12-07
+  - fuente: Birgitta Böckeler
+    url: https://birgitta.info/feed.xml
+    ultimo_item: null
+    ultimo_url: null
+    revisado_en: 2026-12-07
+    nota: La caché local muestra un ítem del 24/11/2026 no registrado en fuentes.md.
+  - fuente: martinfowler.com
+    url: https://martinfowler.com/feed.atom
+    ultimo_item: 2026-12-05
+    ultimo_url: null
+    revisado_en: 2026-12-07
+    nota: Fragments del 05/12, sin tema aplicable.
+  - fuente: Thinking Inc (sitemap)
+    url: https://thinking.inc/sitemap-0.xml
+    ultimo_item: null
+    ultimo_url: null
+    revisado_en: 2026-12-07
+    nota: 349 URLs sin cambios al 07/12. Comparar la lista de URLs con la corrida anterior.
+  - fuente: Jurgen Appelo
+    url: https://substack.jurgenappelo.com/feed
+    ultimo_item: 2026-10-14
+    ultimo_url: null
+    revisado_en: 2026-12-07
+  - fuente: Agility at Scale
+    url: https://agility-at-scale.com/feed/
+    ultimo_item: 2026-11-22
+    ultimo_url: null
+    revisado_en: 2026-12-07
+  - fuente: Chip Huyen
+    url: https://huyenchip.com/feed.xml
+    ultimo_item: 2025-01-16
+    ultimo_url: null
+    revisado_en: 2026-12-07
+  - fuente: Teamcubation / Booster AI
+    url: https://teamcubation.com/blog/feed/
+    ultimo_item: 2026-10-05
+    ultimo_url: null
+    revisado_en: 2026-12-07
+  - fuente: Thinking With You
+    url: https://thinkingwithyou.com/feed/
+    ultimo_item: 2026-08-04
+    ultimo_url: null
+    revisado_en: 2026-12-07
+  - fuente: Runroom (Realworld)
+    url: https://www.runroom.com/es/realworld/categoria/adopcion-de-la-ia
+    ultimo_item: 2026-11-19
+    ultimo_url: null
+    revisado_en: 2026-12-07
+    nota: Sin URLs nuevas en la categoría de adopción al 07/12.
+  - fuente: Abundly AI
+    url: https://www.abundly.ai/blog
+    ultimo_item: 2026-11-06
+    ultimo_url: null
+    revisado_en: 2026-12-07
+  - fuente: Félix López (Substack)
+    url: https://flopezluis.substack.com/feed
+    ultimo_item: 2026-11-13
+    ultimo_url: null
+    revisado_en: 2026-12-07
+  - fuente: Geoffrey Litt
+    url: https://www.geoffreylitt.com/feed.xml
+    ultimo_item: 2026-07-02
+    ultimo_url: null
+    revisado_en: 2026-12-07
+  - fuente: Simon Willison (blog)
+    url: https://simonwillison.net/atom/everything/
+    ultimo_item: null
+    ultimo_url: null
+    revisado_en: 2026-12-07
+    nota: El digest del 07/12 vio 21 entradas nuevas, casi todas sobre Datasette; no registró la fecha de la más reciente.
+  - fuente: Every (every.to)
+    url: https://every.to
+    ultimo_item: 2026-11-30
+    ultimo_url: null
+    revisado_en: 2026-12-07
+    nota: Sin feed verificado; seguir por la lista Tech.
