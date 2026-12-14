@@ -27,13 +27,22 @@ Cómo se diseñan, evalúan y operan agentes.
 - [[Cloudflare - Code Mode]]: En vez de llamar herramientas MCP una por una, el agente escribe código contra una API tipada que corre en un sandbox.
 - [[Digital Applied - Agentic AI Maturity Model]]: Modelo de madurez de cinco etapas para la IA agéntica en empresas.
 - [[distort - Agent Engineering: las 9 capas alrededor del modelo]]: Mapa de las nueve capas que se construyen alrededor del modelo para que un agente trabaje bien sin supervisión.
+- [[Google - Agent Quality]]: Whitepaper de Google: cuatro pilares de calidad, evaluación de afuera hacia adentro y observabilidad con logs, trazas y métricas.
+- [[Google - Agent Tools and Interoperability with MCP]]: Whitepaper de Google: diseño de herramientas para agentes y MCP, con sus riesgos de seguridad para uso en empresas.
+- [[Google - Context Engineering, Sessions and Memory]]: Whitepaper de Google: cómo armar el contexto de un agente con sesiones y memoria de largo plazo.
+- [[Google - Introduction to Agents]]: Whitepaper de Google: modelo, herramientas y orquestación, y una taxonomía de cinco niveles de sistemas con agentes.
+- [[Google - Prototype to Production]]: Whitepaper de Google: evaluación como compuerta, CI/CD, despliegues graduales, operación y protocolo A2A para llevar agentes a producción.
+- [[Hugging Face - Curso de agentes IA]]: Curso gratuito, con versión en español, de los fundamentos de los agentes a smolagents, LangGraph y LlamaIndex.
 - [[IMDA - Model AI Governance Framework for Agentic AI]]: Marco de gobierno para agentes: acotar riesgos, responsabilidad humana, controles técnicos y formación de quien los usa.
 - [[John Suh - Agent platform of 2027]]: Visión de una plataforma de agentes como sistema operativo de la capa de aplicación: actores, filesystem compartido, inbox, listeners y apps que cada usuario modifica.
+- [[Kaggle y Google - 5-Day AI Agents Intensive]]: Guía a tu ritmo con cinco whitepapers, podcasts y codelabs de Google y Kaggle sobre agentes, de herramientas a producción.
 - [[Kiran Prakash - Long-horizon agents and durable execution]]: Patrón de ejecución durable para agentes que trabajan días o semanas: recuperarse de una falla sin repetir pasos ni perder estado.
+- [[LangChain - Building Persistent Agents]]: Qué es un agente persistente (con objetivo, siempre activo, que mejora) y cómo diseñarlo, observarlo y gobernarlo; con tono de producto de LangSmith.
 - [[lauren - Automate Anything with Grok Bot]]: Cómo pensar una automatización con un bot (objetivo, proceso, criterio implícito, feedback y disparadores), contado para cualquier persona.
 - [[Lorna Suriano - Cuál es el número óptimo de agentes]]: Reglas para elegir entre un agente, varios en paralelo o un pipeline, a partir de cuatro estudios.
 - [[Lotte Verheyden - How to build an eval set you can maintain]]: Cómo elegir pocas métricas de evaluación, salidas de fallas reales y atadas a una decisión.
 - [[Louis Valli - Cómo entregar un agente a un cliente]]: Cómo entregarle un agente de IA a un cliente: tres modelos, desde llave en mano hasta una solución empaquetada.
+- [[Lucas Biagetti - Sistemas con IA, del organigrama al diagrama de arquitectura]]: Las cuatro capas clásicas aplicadas a sistemas con IA: los modelos como infraestructura y los agentes solo en la capa de aplicación.
 - [[Matteo Vaccari - Tests as data]]: Si la IA escribe código y tests, el contrato tiene que estar en datos de test legibles, no en el código de test que el agente puede cambiar.
 - [[McKinsey - Transforming tech services for agentic AI]]: La IA agéntica amenaza el negocio de los proveedores de servicios tecnológicos pero también les abre una oportunidad mayor, si reinventan su propuesta.
 - [[Notion - A new shape for work]]: Guía de un vendor (unos 50 min) sobre contexto compartido y agentes compartidos para equipos.

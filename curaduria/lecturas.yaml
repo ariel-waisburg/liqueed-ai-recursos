@@ -17,7 +17,7 @@
 # Textos (pedido de Ari, 25/11/2026): cortos, sobrios y verificables. Nada que suponga la etapa de la
 # organización de quien lee ni prometa resultados. `minutos` va en la tarjeta, no en el título.
 
-revisado: 2026-12-07
+revisado: 2026-12-14
 
 lecturas_rapidas:
   - id: adopcion-10
@@ -139,6 +139,8 @@ recorridos:
         por_que: "Técnicas para entender el código que escriben los agentes."
       - ficha: "Stanford - CS 329Z Engineering AI Agents"
         por_que: "Curso de Stanford para construir y evaluar sistemas con agentes."
+      - ficha: "Lucas Biagetti - Sistemas con IA, del organigrama al diagrama de arquitectura"
+        por_que: "Cómo ordenar agentes, herramientas y modelos en capas. En español."
 
   - id: cultura-adopcion-social
     titulo: "Cultura y RR. HH."

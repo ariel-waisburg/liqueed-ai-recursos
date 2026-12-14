@@ -17,9 +17,12 @@ Marcos para decidir, gobernar y medir el valor de la IA.
 - [[FBI IC3 - Cyber Actors Use Super Intelligence to Automate Attacks]]: Alerta del FBI e IC3: cómo se ven los ataques automatizados con agentes y qué controles y registros pide.
 - [[Félix López - Nuestra estrategia para la adopción de IA]]: Cómo una organización de ingeniería de más de 100 personas, con restricciones fuertes de datos y seguridad, se organizó para ser "AI First".
 - [[GDS - AI Playbook for the UK Government]]: Diez principios y un modelo de responsabilidades para usar IA de forma segura en una gran organización.
+- [[Google - Agent Tools and Interoperability with MCP]]: Whitepaper de Google: diseño de herramientas para agentes y MCP, con sus riesgos de seguridad para uso en empresas.
+- [[Google - Prototype to Production]]: Whitepaper de Google: evaluación como compuerta, CI/CD, despliegues graduales, operación y protocolo A2A para llevar agentes a producción.
 - [[Hustle Badger - AI Maturity Model]]: Herramienta para medir qué tan preparada está una organización para usar IA.
 - [[Imas, Koh y Legg - Organizing Intelligence]]: Modelo teórico de 108 páginas: la coordinación, más que la competencia, define cómo la IA reorganiza las empresas.
 - [[IMDA - Model AI Governance Framework for Agentic AI]]: Marco de gobierno para agentes: acotar riesgos, responsabilidad humana, controles técnicos y formación de quien los usa.
+- [[LangChain - Building Persistent Agents]]: Qué es un agente persistente (con objetivo, siempre activo, que mejora) y cómo diseñarlo, observarlo y gobernarlo; con tono de producto de LangSmith.
 - [[Mitchell Hashimoto - La whiteboard defense]]: Un criterio para lanzar código generado con IA: poder explicarlo y defenderlo en un pizarrón.
 - [[NIST - Perfil de IA generativa del AI RMF]]: Doce riesgos propios de la IA generativa y más de 200 acciones sugeridas para gobernarlos, medirlos y gestionarlos.
 - [[OWASP - Top 10 2025 de riesgos para LLMs y aplicaciones de IA generativa]]: Los diez riesgos de seguridad más importantes en aplicaciones con LLMs y cómo mitigarlos, en español.
