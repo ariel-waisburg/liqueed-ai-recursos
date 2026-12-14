@@ -7,9 +7,26 @@ Registro de los bookmarks de X de Ari que ya pasaron por la rúbrica, para que c
 - Cuando el motivo dice "3,xx", es el puntaje con la rúbrica; si no, el bookmark no pasó un filtro de entrada.
 - **Resultado de la primera pasada:** 13 candidatos, 2 para próximas semanas y 381 descartados. El 01/12/2026 Ari aprobó 10 de los 13 candidatos y rechazó 3 (n.º 2, 7 y 8 del digest).
 - **Segunda revisión:** 07/12/2026. El conector devolvió 99 bookmarks en una sola página (sin carpetas); 38 eran nuevos: 2 candidatos (digest 2026-12-07, n.º 3 y 4) y 36 descartados. Las filas nuevas van arriba de la tabla.
+- **Tercera revisión:** 14/12/2026. El conector devolvió 99 bookmarks en una sola página, sin `next_token` y sin carpetas; 16 eran nuevos y los 16 quedaron descartados (el que más se acercó fue el de LangChain, 2,90).
 
 | ID | Autor | Fecha del post | Revisado | Decisión | Motivo |
 |---|---|---|---|---|---|
+| 2131785025096237223 | @IgnacioMieites | 2026-12-12 | 2026-12-14 | descartado | MCP personal para comprar en supermercados; uso doméstico |
+| 2131385635449548824 | @ElianXBT | 2026-12-11 | 2026-12-14 | descartado | pregunta sin contenido |
+| 2131138445820981281 | @tinicassi | 2026-12-10 | 2026-12-14 | descartado | pregunta, sin contenido ni evidencia |
+| 2130708859564216429 | @fedepardog | 2026-12-09 | 2026-12-14 | descartado | setup personal (Claude en un NAS), no aplica a corporaciones |
+| 2131031708115886548 | @DelfiIrazusta | 2026-12-10 | 2026-12-14 | descartado | aviso de un equipo sobre una certificación de Google Skills; el sitio devuelve 403 y no se puede evaluar |
+| 2130750649507643844 | @MarianIntuit | 2026-12-09 | 2026-12-14 | descartado | no trata sobre IA |
+| 2130846206100447503 | @vartekxx | 2026-12-10 | 2026-12-14 | descartado | promocional, estilo engagement, sin método |
+| 2130761587686588702 | @lapizarraar | 2026-12-09 | 2026-12-14 | descartado | no trata sobre IA (datos económicos) |
+| 2131029696729202784 | @benln | 2026-12-10 | 2026-12-14 | descartado | guía de buenas prácticas de un producto concreto; el texto no se pudo leer sin JavaScript |
+| 2130753340875125213 | @EGruini | 2026-12-09 | 2026-12-14 | descartado | setup personal de ocho agentes, en video, sin método replicable |
+| 2130680846738940320 | @lucasmeijer | 2026-12-09 | 2026-12-14 | descartado | skill personal para alinear tareas con un agente; herramienta individual |
+| 2130360468778999901 | @LangChain | 2026-12-08 | 2026-12-14 | descartado | 2,90: LangChain, Building Persistent Agents (3,40 menos 0,5 por tono de producto; 42 min). Ver digest 2026-12-14, descartes que rozaron la vara |
+| 2130571599896330374 | @minheo93698092 | 2026-12-09 | 2026-12-14 | descartado | promocional, pide darle a un bot un sitio de un vendor; sin evidencia |
+| 2130000079423672471 | @seldo | 2026-12-07 | 2026-12-14 | descartado | curso de evals de Kaggle y Google del 25 al 29/01/2027: todavía no hay materiales; reevaluar en enero |
+| 2129763201298710807 | @DPrello | 2026-12-07 | 2026-12-14 | descartado | no trata sobre IA |
+| 2129973870849372202 | @kiaraplds | 2026-12-07 | 2026-12-14 | descartado | novedades de producto de un vendor |
 | 2129731793741828515 | @fmontes | 2026-12-07 | 2026-12-07 | descartado | recomendación de una herramienta de dictado, sin evaluación |
 | 2129711572658626886 | @Apuntes_ | 2026-12-06 | 2026-12-07 | descartado | anécdota de un tercero, sin fuente verificable |
 | 2129511295091122634 | @pablosanchezmv | 2026-12-06 | 2026-12-07 | descartado | pregunta, sin contenido |
