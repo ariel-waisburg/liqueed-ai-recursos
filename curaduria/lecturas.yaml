@@ -141,6 +141,8 @@ recorridos:
         por_que: "Curso de Stanford para construir y evaluar sistemas con agentes."
       - ficha: "Lucas Biagetti - Sistemas con IA, del organigrama al diagrama de arquitectura"
         por_que: "Cómo ordenar agentes, herramientas y modelos en capas. En español."
+      - ficha: "Google - Agent Quality"
+        por_que: "Cómo evaluar agentes: calidad en cuatro pilares, evaluación del resultado y de la trayectoria, y observabilidad."
 
   - id: cultura-adopcion-social
     titulo: "Cultura y RR. HH."
@@ -185,3 +187,5 @@ recorridos:
         por_que: "Diez principios para usar IA en el gobierno británico."
       - ficha: "Sergii Makarevych - Agentic evals"
         por_que: "Cómo comprobar qué cambió un agente y si lo repite, antes de darle permisos."
+      - ficha: "Google - Prototype to Production"
+        por_que: "Despliegues graduales, vuelta atrás y trazas de operación para llevar agentes a producción."
