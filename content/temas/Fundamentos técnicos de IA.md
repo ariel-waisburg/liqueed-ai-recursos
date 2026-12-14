@@ -14,7 +14,10 @@ Cómo funcionan por dentro los modelos y los sistemas de ML en producción.
 - [[CampusX - AI Engineering Roadmap]]: Roadmap de 16 niveles para volverse AI engineer, de los fundamentos de software a RAG, agentes, evals, LLMOps y entrevistas.
 - [[Chip Huyen - MLOps guide]]: Ruta de aprendizaje y recursos para llevar modelos de ML a producción, más consejos de carrera.
 - [[François Chollet - Deep Learning with Python]]: El libro del creador de Keras para entender cómo funcionan las redes neuronales por detrás, ahora en una tercera edición (2025) que llega hasta modelos generativos.
+- [[Google - Context Engineering, Sessions and Memory]]: Whitepaper de Google: cómo armar el contexto de un agente con sesiones y memoria de largo plazo.
+- [[Google - Introduction to Agents]]: Whitepaper de Google: modelo, herramientas y orquestación, y una taxonomía de cinco niveles de sistemas con agentes.
 - [[Henrik Kniberg - Presentando el libro Generative AI in a Nutshell]]: Henrik Kniberg presenta el libro que amplía su video "Generative AI in a Nutshell", pensado para todo público y traducido con IA a 32 idiomas.
+- [[Hugging Face - Curso de agentes IA]]: Curso gratuito, con versión en español, de los fundamentos de los agentes a smolagents, LangGraph y LlamaIndex.
 - [[Maarten Grootendorst - A Visual Guide to Agent Harnesses]]: Comparación visual de cuatro harnesses de código abierto a partir de su código.
 - [[Matt Pocock - Full Walkthrough Workflow for AI Coding]]: Workshop de Matt Pocock con un flujo completo para programar con agentes, de una idea ambigua a un PRD, issues en vertical slices e implementación con TDD.
 - [[roadmap.sh - AI Engineer Roadmap]]: Roadmap interactivo y comunitario para volverse AI engineer: LLMs, prompting, seguridad, embeddings, bases vectoriales, RAG, agentes, multimodal y MCP.

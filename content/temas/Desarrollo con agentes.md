@@ -40,9 +40,11 @@ Cómo se trabaja con agentes de código: workflows, calidad, tests, CI, slop.
 - [[Jalal Ashrafi - Stop babysitting your PRs]]: Un loop de código determinístico, sin IA, que mueve los PRs de varios agentes: les pide arreglos, gradúa el riesgo y persigue a los revisores.
 - [[Josiah Parappally - Cómo despachar cambios con agentes como en Ramp]]: La cadena que permite delegar un cambio a un agente y pasar a otra cosa: entorno, agentes en volumen, CI, revisión con evidencia, merge queue y QA en staging.
 - [[Julián De Angelis - Cognitive Debt in AI-Native Software Engineering]]: Qué es la deuda cognitiva y prácticas de equipo para que no crezca al trabajar con agentes.
+- [[Kaggle y Google - 5-Day AI Agents Intensive]]: Guía a tu ritmo con cinco whitepapers, podcasts y codelabs de Google y Kaggle sobre agentes, de herramientas a producción.
 - [[Kun Chen - Los cuatro tipos de validación en CI]]: Separar cuatro tipos de validación y correr cada uno en el momento justo, porque correr todo en cada PR no escala a la velocidad de los agentes.
 - [[Lenny's Podcast - Coding is solved, now what (Simon Willison)]]: Simon Willison sobre qué cambió en la ingeniería de software con los agentes de código y qué sigue siendo trabajo humano.
 - [[Lorna Suriano - Cuál es el número óptimo de agentes]]: Reglas para elegir entre un agente, varios en paralelo o un pipeline, a partir de cuatro estudios.
+- [[Lucas Biagetti - Sistemas con IA, del organigrama al diagrama de arquitectura]]: Las cuatro capas clásicas aplicadas a sistemas con IA: los modelos como infraestructura y los agentes solo en la capa de aplicación.
 - [[Maarten Grootendorst - A Visual Guide to Agent Harnesses]]: Comparación visual de cuatro harnesses de código abierto a partir de su código.
 - [[Maggie Appleton - One Developer, Two Dozen Agents, Zero Alignment]]: Los agentes de código están pensados para una persona sola, y el problema ahora es alinearse en equipo.
 - [[Mark Ajzenstadt - Prácticas de ingeniería antes que skills y subagentes]]: Lo que hace funcionar a los agentes que escriben código son prácticas de ingeniería de siempre, no más skills y subagentes.

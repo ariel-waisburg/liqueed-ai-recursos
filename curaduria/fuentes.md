@@ -70,6 +70,12 @@ Se suman al relevamiento cuando Ari lo confirme: martinfowler.com, Anthropic, Hu
 |---|---|---|---|---|---|
 | Every (every.to) | Sitio https://every.to; no verificamos un feed en esta carga (seguir también por la lista Tech) | 30/11/2026 (Laura Entis, *Five setups for getting AI to write like you*) | a prueba | Semanal | Medio que vende un producto propio. Vigilar el tono comercial y aplicar la penalización de la rúbrica cuando corresponda. |
 
+## Sumadas por Ari el 14/12/2026 (digest del 14/12)
+
+| Fuente | Feed o método verificado | Último ítem al 14/12/2026 | Estado | Cadencia | Notas |
+|---|---|---|---|---|---|
+| Lucas Biagetti (lucasbiagetti.com.ar) | Sin RSS ni sitemap. Índice de posts con fechas en https://lucasbiagetti.com.ar/posts.js (cada post tiene texto fuente en `/posts/<id>.md`) | 03/12/2026 (*Sistemas con IA: del "organigrama" al "diagrama" de arquitectura*) | a prueba | Irregular (4 posts en 2026) | En español. Practicante, no referente: desarrolla Optea y la usa de ejemplo; separar el criterio de diseño de lo que sea promoción de su producto. También se lo sigue por la lista Tech (@LucasBiagettiA). |
+
 ## Pendientes
 
 - Newsletters por email: esperan a que Ari active el email de Faro. Hasta entonces, no suscribirse a nada.
