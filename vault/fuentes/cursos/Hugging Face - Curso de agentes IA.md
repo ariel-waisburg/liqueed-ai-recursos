@@ -31,7 +31,7 @@ publish: false
 Temas: [[Agentes y evals]] · [[Fundamentos técnicos de IA]]
 
 ## Por qué lo guardé
-_(completar)_
+Lo sumamos como plan de formación gratuito, con versión en español, para perfiles técnicos que quieren aprender a construir agentes desde cero: va de los fundamentos a frameworks como smolagents, LangGraph y LlamaIndex, con prácticas que corren en el navegador.
 
 ## En una línea
 Curso gratuito de Hugging Face, con versión en español, que va de los fundamentos de los agentes a frameworks como smolagents, LangGraph y LlamaIndex, con prácticas y una asignación final.

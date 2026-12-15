@@ -28,6 +28,9 @@ publish: false
 
 Temas: [[Agentes y evals]] · [[Gobernanza de IA]]
 
+## Por qué lo guardé
+Lo sumamos porque describe cómo llevar un agente a producción: evaluación como control del pipeline, despliegues graduales con todo versionado para poder volver atrás, y un ciclo de operación que convierte cada incidente en un caso de la suite de evaluación.
+
 ## En una línea
 Whitepaper de Google (día 5 de su curso de agentes) con una guía para llevar un agente a producción: evaluación como control de calidad, CI/CD, despliegues graduales, operación y protocolo A2A.
 

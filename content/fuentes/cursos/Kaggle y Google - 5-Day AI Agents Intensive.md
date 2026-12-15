@@ -28,6 +28,9 @@ publish: false
 
 Temas: [[Agentes y evals]] · [[Desarrollo con agentes]]
 
+## Por qué lo guardé
+Lo sumamos como recorrido de formación en cinco días que junta whitepapers, podcasts y ejercicios de código sobre agentes: definición, herramientas y MCP, contexto y memoria, calidad y paso a producción. Los ejercicios usan herramientas de Google, pero los conceptos se pueden leer aparte.
+
 ## En una línea
 Guía de aprendizaje de Kaggle, a tu ritmo, basada en el curso en vivo que Google dictó del 10 al 14 de noviembre de 2025: cinco whitepapers, podcasts y codelabs sobre agentes.
 

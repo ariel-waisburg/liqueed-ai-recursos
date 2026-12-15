@@ -31,7 +31,7 @@ publish: false
 Temas: [[Agentes y evals]] · [[Fundamentos técnicos de IA]]
 
 ## Por qué lo guardé
-_(completar)_
+Lo sumamos porque explica con detalle cómo armar el contexto de un agente en dos piezas, la sesión en curso y la memoria que persiste entre sesiones, y trata decisiones concretas como compactar historiales largos, consolidar memorias y registrar de dónde salió cada una.
 
 ## En una línea
 Whitepaper de Google (día 3 de su curso de agentes) sobre cómo armar el contexto de un agente con dos piezas: la sesión (la conversación en curso) y la memoria (lo que persiste entre sesiones).
