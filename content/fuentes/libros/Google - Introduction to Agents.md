@@ -29,6 +29,9 @@ publish: false
 
 Temas: [[Agentes y evals]] · [[Fundamentos técnicos de IA]]
 
+## Por qué lo guardé
+Lo sumamos como puerta de entrada al tema para perfiles técnicos y de producto: define qué es un agente a partir de modelo, herramientas y orquestación, propone una taxonomía de cinco niveles y explica por qué la calidad depende de la ingeniería de todo el sistema y no solo del prompt.
+
 ## En una línea
 Whitepaper de Google (día 1 de su curso de agentes) que define qué es un agente, lo descompone en modelo, herramientas y orquestación, y propone una taxonomía de cinco niveles.
 

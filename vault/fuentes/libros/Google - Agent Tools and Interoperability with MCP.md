@@ -31,7 +31,7 @@ publish: false
 Temas: [[Agentes y evals]] · [[Gobernanza de IA]]
 
 ## Por qué lo guardé
-_(completar)_
+Lo sumamos porque junta buenas prácticas para diseñar herramientas para agentes con una mirada sobria de MCP: qué resuelve como estándar abierto y qué riesgos de seguridad trae en una empresa, desde la inyección de capacidades hasta el problema del 'confused deputy'.
 
 ## En una línea
 Whitepaper de Google (día 2 de su curso de agentes) sobre cómo diseñar herramientas para agentes y sobre el Model Context Protocol, con sus ventajas y sus riesgos para uso en empresas.

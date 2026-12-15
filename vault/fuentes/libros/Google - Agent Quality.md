@@ -30,7 +30,7 @@ publish: false
 Temas: [[Agentes y evals]]
 
 ## Por qué lo guardé
-_(completar)_
+Lo sumamos porque propone un marco para evaluar agentes que mira no solo si la tarea se hizo, sino cómo: cuatro pilares de calidad, evaluación del resultado y de la trayectoria, y observabilidad con logs, trazas y métricas.
 
 ## En una línea
 Whitepaper de Google (día 4 de su curso de agentes) que propone cuatro pilares de calidad, una evaluación "de afuera hacia adentro" y la observabilidad con logs, trazas y métricas.

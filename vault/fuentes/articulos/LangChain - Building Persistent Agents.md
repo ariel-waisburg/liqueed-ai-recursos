@@ -31,7 +31,7 @@ publish: false
 Temas: [[Agentes y evals]] · [[Gobernanza de IA]]
 
 ## Por qué lo guardé
-_(completar)_
+Lo sumamos porque ordena los agentes que trabajan solos hacia un objetivo duradero en tres miradas: cómo se diseñan, cómo se observan con trazas y evals, y cómo se gobiernan con permisos aplicados fuera del prompt. Es material de un vendor y buena parte de los ejemplos depende de LangSmith, pero las ideas sirven sin la herramienta.
 
 ## En una línea
 Define los "agentes persistentes" (con objetivo, siempre activos, que mejoran y trabajan en varias superficies) y los mira desde tres ángulos: comportamiento diseñado, observado y gobernado.
