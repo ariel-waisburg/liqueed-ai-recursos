@@ -11,6 +11,13 @@ Configuración de curaduría que leen las corridas automáticas de Faro (el bot 
 | `digests/` | Un archivo por digest semanal (`AAAA-MM-DD.md`), con las candidatas y lo que decidió Ari. |
 | [marcadores.yaml](marcadores.yaml) | Dónde quedó cada fuente (feeds, lista Tech, bookmarks, bandeja) en la última corrida, para que la siguiente lea solo lo nuevo. Se actualiza en el mismo PR que el digest. |
 
+## Skills
+
+| Skill | Para qué |
+|---|---|
+| [`.claude/skills/digest-semanal/SKILL.md`](../.claude/skills/digest-semanal/SKILL.md) | Método de la corrida del digest semanal: resultado, fuentes, restricciones, pasos y entregable (resumen corto para celular y detalle numerado con links). Los criterios de evaluación siguen en [rubrica.md](rubrica.md). |
+| [`.claude/skills/sumar-fuente/SKILL.md`](../.claude/skills/sumar-fuente/SKILL.md) | Cómo cargar fichas en `vault/` cuando Ari aprueba recursos. |
+
 ## Decisiones aprobadas por Ari (24/11/2026)
 
 - Modelo operativo: un solo bot (Faro) con rutinas, y Ari decide en un digest semanal.
