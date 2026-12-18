@@ -40,6 +40,8 @@ jobs:
         run: python3 scripts/publicar.py vault content "Recursos de IA · Liqueed"
       - name: Build Quartz
         run: npx quartz build
+      - name: Redirigir las páginas a la web de liqueed
+        run: python3 scripts/redirigir.py
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
