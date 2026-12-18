@@ -1,0 +1,22 @@
+name: Sincronizar con la web de liqueed
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  sincronizar:
+    if: github.ref == 'refs/heads/main' && github.repository == 'ariel-waisburg/liqueed-ai-recursos'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Solicitar a Vercel que reconstruya la web
+        env:
+          DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK_LIQUEED_WEB }}
+        run: |
+          test -n "$DEPLOY_HOOK"
+          curl --fail --silent --show-error --output /dev/null \
+            --retry 2 --max-time 30 --request POST "$DEPLOY_HOOK"
