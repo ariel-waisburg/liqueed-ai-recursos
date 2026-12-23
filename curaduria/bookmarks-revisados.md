@@ -8,9 +8,21 @@ Registro de los bookmarks de X de Ari que ya pasaron por la rúbrica, para que c
 - **Resultado de la primera pasada:** 13 candidatos, 2 para próximas semanas y 381 descartados. El 01/12/2026 Ari aprobó 10 de los 13 candidatos y rechazó 3 (n.º 2, 7 y 8 del digest).
 - **Segunda revisión:** 07/12/2026. El conector devolvió 99 bookmarks en una sola página (sin carpetas); 38 eran nuevos: 2 candidatos (digest 2026-12-07, n.º 3 y 4) y 36 descartados. Las filas nuevas van arriba de la tabla.
 - **Tercera revisión:** 14/12/2026. El conector devolvió 99 bookmarks en una sola página, sin `next_token` y sin carpetas; 16 eran nuevos y los 16 quedaron descartados (el que más se acercó fue el de LangChain, 2,90).
+- **Cuarta revisión:** 21/12/2026. El conector devolvió 100 bookmarks en página 1 (sin carpetas); 11 eran nuevos y 89 ya estaban registrados: 1 candidato (digest 2026-12-21, n.º 5) y 10 descartados. Total en el registro: 461 IDs.
 
 | ID | Autor | Fecha del post | Revisado | Decisión | Motivo |
 |---|---|---|---|---|---|
+| 2134011578966216936 | @NeelNanda5 | 2026-12-18 | 2026-12-21 | descartado | anuncio de renuncia a Google DeepMind; noticia/opinión sin método aplicable |
+| 2133172872311161238 | @GaliciaInvestor | 2026-12-16 | 2026-12-21 | descartado | no trata sobre IA (cartas de Berkshire Hathaway) |
+| 2133177568899518618 | @santtiagom_ | 2026-12-16 | 2026-12-21 | candidato | 4,10 — libro de 850 págs. de Haggai Roitman en arXiv:2606.24937 (digest 2026-12-21, n.º 5) |
+| 2133186091096084715 | @MathiasChu | 2026-12-16 | 2026-12-21 | descartado | uso personal de agente para viajes, no aplicable a corporaciones |
+| 2132788435316273467 | @FedexSTi | 2026-12-15 | 2026-12-21 | descartado | clip informal de divulgación ("AI Stack"), sin método |
+| 2132558907398590597 | @MonidHQ | 2026-12-14 | 2026-12-21 | descartado | anuncio promocional de herramienta (findpeople.so) |
+| 2132523560593743943 | @fernandezpm | 2026-12-14 | 2026-12-21 | descartado | 3,20 — manifiesto personal human-md.ai, sin método ni bajada corporativa |
+| 2132546407278272559 | @Mahaximus_ | 2026-12-14 | 2026-12-21 | descartado | wiki comunitaria de herramienta de consumo (grokbotwiki.com) |
+| 2132638743479845172 | @gonahmias | 2026-12-15 | 2026-12-21 | descartado | no trata sobre IA (recomendaciones de series) |
+| 2132582066567123369 | @bot | 2026-12-14 | 2026-12-21 | descartado | anuncio de funcionalidad de producto (Grok Bot) |
+| 2132543907850584498 | @juancruzz | 2026-12-14 | 2026-12-21 | descartado | truco personal para ahorrar tokens entre suscripciones |
 | 2131785025096237223 | @IgnacioMieites | 2026-12-12 | 2026-12-14 | descartado | MCP personal para comprar en supermercados; uso doméstico |
 | 2131385635449548824 | @ElianXBT | 2026-12-11 | 2026-12-14 | descartado | pregunta sin contenido |
 | 2131138445820981281 | @tinicassi | 2026-12-10 | 2026-12-14 | descartado | pregunta, sin contenido ni evidencia |
