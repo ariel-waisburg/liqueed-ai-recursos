@@ -9,9 +9,25 @@ Registro de los bookmarks de X de Ari que ya pasaron por la rúbrica, para que c
 - **Segunda revisión:** 07/12/2026. El conector devolvió 99 bookmarks en una sola página (sin carpetas); 38 eran nuevos: 2 candidatos (digest 2026-12-07, n.º 3 y 4) y 36 descartados. Las filas nuevas van arriba de la tabla.
 - **Tercera revisión:** 14/12/2026. El conector devolvió 99 bookmarks en una sola página, sin `next_token` y sin carpetas; 16 eran nuevos y los 16 quedaron descartados (el que más se acercó fue el de LangChain, 2,90).
 - **Cuarta revisión:** 21/12/2026. El conector devolvió 100 bookmarks en página 1 (sin carpetas); 11 eran nuevos y 89 ya estaban registrados: 1 candidato (digest 2026-12-21, n.º 5) y 10 descartados. Total en el registro: 461 IDs.
+- **Quinta revisión:** 28/12/2026. El conector devolvió 100 bookmarks en página 1 (sin carpetas); 15 eran nuevos y la página 2 trajo solo IDs ya registrados: los 15 quedaron descartados. Total en el registro: 476 IDs.
 
 | ID | Autor | Fecha del post | Revisado | Decisión | Motivo |
 |---|---|---|---|---|---|
+| 2137245949198266490 | @francorenovado | 2026-12-27 | 2026-12-28 | descartado | no trata sobre IA (ciudades de la Patagonia) |
+| 2137222323807899851 | @silvinabaldino | 2026-12-27 | 2026-12-28 | descartado | no trata sobre IA (aperturas gastronómicas) |
+| 2137153546516578690 | @fmendiguren | 2026-12-27 | 2026-12-28 | descartado | no trata sobre IA (gastronomía) |
+| 2137152678925058509 | @dzapatillas | 2026-12-27 | 2026-12-28 | descartado | no trata sobre IA (gastronomía) |
+| 2136939844236361912 | @santtiagom_ | 2026-12-26 | 2026-12-28 | descartado | tip breve de prompt para aprender un tema; uso personal, sin método |
+| 2136532591318896855 | @h100envy | 2026-12-25 | 2026-12-28 | descartado | lista de cursos gratuitos (aileak.zip/courses), formación individual sin bajada corporativa |
+| 2136443601794289845 | @vvs00 | 2026-12-25 | 2026-12-28 | descartado | no trata sobre IA (cine) |
+| 2136237220264812640 | @micascapino_ | 2026-12-24 | 2026-12-28 | descartado | no trata sobre IA (gastronomía) |
+| 2135825139757396219 | @rodrigo_lloret | 2026-12-23 | 2026-12-28 | descartado | no trata sobre IA (política) |
+| 2135770842202009610 | @MathiasChu | 2026-12-23 | 2026-12-28 | descartado | informe sobre ventas y publicidad; el post no trae enlace legible |
+| 2135542800926101592 | @Nacho_Pouiller | 2026-12-22 | 2026-12-28 | descartado | no trata sobre IA (política) |
+| 2135542394661605655 | @FedeDeStefano90 | 2026-12-22 | 2026-12-28 | descartado | no trata sobre IA (economía) |
+| 2135473383630336482 | @NLupotti | 2026-12-22 | 2026-12-28 | descartado | caso comercial de captación de leads con anuncios y un agente de WhatsApp; sin método |
+| 2135467628403761627 | @MathiasChu | 2026-12-22 | 2026-12-28 | descartado | truco de cuota de uso personal (/letter en Claude) |
+| 2135397007485206682 | @alangosiker | 2026-12-22 | 2026-12-28 | descartado | carrusel de imágenes sobre roles que cambian en tecnología, sin texto ni fuentes enlazadas |
 | 2134011578966216936 | @NeelNanda5 | 2026-12-18 | 2026-12-21 | descartado | anuncio de renuncia a Google DeepMind; noticia/opinión sin método aplicable |
 | 2133172872311161238 | @GaliciaInvestor | 2026-12-16 | 2026-12-21 | descartado | no trata sobre IA (cartas de Berkshire Hathaway) |
 | 2133177568899518618 | @santtiagom_ | 2026-12-16 | 2026-12-21 | candidato | 4,10 — libro de 850 págs. de Haggai Roitman en arXiv:2606.24937 (digest 2026-12-21, n.º 5) |
